@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Mac
+.DS_Store
+
+# Files the pipeline creates when it runs (the code makes them again)
+**/chunks/
+**/logs/
+**/checkpoint.json
+**/ingested_data/
+**/bad_rows/
+**/validated_data/
+**/rejected/
+**/output/
+**/_to_delete/
+
+# Test output
+test_results.txt
+test_results.xml
+test_run/
+
+# Secrets and API data
+.env
+raw/
