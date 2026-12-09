@@ -1,0 +1,24 @@
+# Config
+# Folders are relative to the project folder.
+data_folder: data
+ingested_folder: ingest/ingested_data
+bad_rows_folder: ingest/bad_rows
+bad_rows_file: bad_rows.csv
+
+# Validation layer
+validated_folder: validate/validated_data
+rejected_folder: validate/rejected
+rejected_file: rejected_rows.csv
+valid_country_codes:
+  - IN
+  - AE
+  - SA
+
+# Transformation layer
+transformed_folder: transform/output     # the store master (clean) is saved here
+clean_folder: output/clean               # clean sales: country=<code>/dt=<date>/sales.parquet
+transform_rejected_folder: transform/rejected
+transform_rejected_file: transform_rejected_rows.csv
+
+# Analytics layer
+analytics_folder: analytics/output

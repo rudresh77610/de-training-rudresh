@@ -1,0 +1,2628 @@
+[
+  {
+    "order_id": "ORD-SA-001589",
+    "order_date": "2026-11-06",
+    "quantity": 5,
+    "country_code": "SA",
+    "store_id": "S100",
+    "item": {
+      "item_id": "I003",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 8.33
+    }
+  },
+  {
+    "order_id": "ORD-AE-002680",
+    "order_date": "2026-11-06",
+    "quantity": 9,
+    "country_code": "AE",
+    "store_id": "S024",
+    "item": {
+      "item_id": "I015",
+      "item_type": "Cleaning",
+      "item_category": "Home",
+      "item_price": 27.75
+    }
+  },
+  {
+    "order_id": "ORD-AE-002366",
+    "order_date": "2026-11-06",
+    "quantity": 6,
+    "country_code": "AE",
+    "store_id": "S081",
+    "item": {
+      "item_id": "I005",
+      "item_type": "Beverage Mix",
+      "item_category": "Grocery",
+      "item_price": 18.94
+    }
+  },
+  {
+    "order_id": "ORD-SA-009049",
+    "order_date": "2026-11-06",
+    "quantity": 3,
+    "country_code": "SA",
+    "store_id": "S090",
+    "item": {
+      "item_id": "I009",
+      "item_type": "Water",
+      "item_category": "Beverages",
+      "item_price": 3.95
+    }
+  },
+  {
+    "order_id": "ORD-AE-001626",
+    "order_date": "2026-11-06",
+    "quantity": 10,
+    "country_code": "AE",
+    "store_id": "S072",
+    "item": {
+      "item_id": "I011",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 19.37
+    }
+  },
+  {
+    "order_id": "ORD-AE-000094",
+    "order_date": "2026-11-06",
+    "quantity": 10,
+    "country_code": "AE",
+    "store_id": "S024",
+    "item": {
+      "item_id": "I021",
+      "item_type": "Oral Care",
+      "item_category": "Personal Care",
+      "item_price": 16.7
+    }
+  },
+  {
+    "order_id": "ORD-SA-004019",
+    "order_date": "2026-11-06",
+    "quantity": 10,
+    "country_code": "SA",
+    "store_id": "S091",
+    "item": {
+      "item_id": "I015",
+      "item_type": "Cleaning",
+      "item_category": "Home",
+      "item_price": 27.75
+    }
+  },
+  {
+    "order_id": "ORD-AE-001075",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "AE",
+    "store_id": "S035",
+    "item": {
+      "item_id": "I004",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 7.13
+    }
+  },
+  {
+    "order_id": "ORD-AE-001592",
+    "order_date": "2026-11-06",
+    "quantity": 5,
+    "country_code": "AE",
+    "store_id": "S074",
+    "item": {
+      "item_id": "I018",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 25.62
+    }
+  },
+  {
+    "order_id": "ORD-SA-009934",
+    "order_date": "2026-11-06",
+    "quantity": 3,
+    "country_code": "SA",
+    "store_id": "S086",
+    "item": {
+      "item_id": "I009",
+      "item_type": "Water",
+      "item_category": "Beverages",
+      "item_price": 3.95
+    }
+  },
+  {
+    "order_id": "ORD-AE-002202",
+    "order_date": "2026-11-06",
+    "quantity": -3,
+    "country_code": "AE",
+    "store_id": "S029",
+    "item": {
+      "item_id": "I021",
+      "item_type": "Oral Care",
+      "item_category": "Personal Care",
+      "item_price": 16.7
+    }
+  },
+  {
+    "order_id": "ORD-SA-003639",
+    "order_date": "2026-11-06",
+    "quantity": 7,
+    "country_code": "SA",
+    "store_id": "S045",
+    "item": {
+      "item_id": "I019",
+      "item_type": "Hair Care",
+      "item_category": "Personal Care",
+      "item_price": 16.76
+    }
+  },
+  {
+    "order_id": "ORD-SA-005526",
+    "order_date": "2026-11-06",
+    "quantity": 3,
+    "country_code": "SA",
+    "store_id": "S089",
+    "item": {
+      "item_id": "I001",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 16.71
+    }
+  },
+  {
+    "order_id": "ORD-AE-006281",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "AE",
+    "store_id": "S085",
+    "item": {
+      "item_id": "I016",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 24.07
+    }
+  },
+  {
+    "order_id": "ORD-SA-009088",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "SA",
+    "store_id": "S086",
+    "item": {
+      "item_id": "I008",
+      "item_type": "Soft Drink",
+      "item_category": "Beverages",
+      "item_price": 1.61
+    }
+  },
+  {
+    "order_id": "ORD-SA-000904",
+    "order_date": "2026-11-06",
+    "quantity": 6,
+    "country_code": "SA",
+    "store_id": "S099",
+    "item": {
+      "item_id": "I022",
+      "item_type": "Skin Care",
+      "item_category": "Personal Care",
+      "item_price": 14.87
+    }
+  },
+  {
+    "order_id": "ORD-AE-007207",
+    "order_date": "2026-11-06",
+    "quantity": 7,
+    "country_code": "AE",
+    "store_id": "S071",
+    "item": {
+      "item_id": "I020",
+      "item_type": "Body Care",
+      "item_category": "Personal Care",
+      "item_price": 3.11
+    }
+  },
+  {
+    "order_id": "ORD-SA-009114",
+    "order_date": "2026-11-06",
+    "quantity": 2,
+    "country_code": "SA",
+    "store_id": "S093",
+    "item": {
+      "item_id": "I021",
+      "item_type": "Oral Care",
+      "item_category": "Personal Care",
+      "item_price": 16.7
+    }
+  },
+  {
+    "order_id": "ORD-SA-006322",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "SA",
+    "store_id": "S094",
+    "item": {
+      "item_id": "I003",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 8.33
+    }
+  },
+  {
+    "order_id": "ORD-AE-000857",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "AE",
+    "store_id": "S084",
+    "item": {
+      "item_id": "I015",
+      "item_type": "Cleaning",
+      "item_category": "Home",
+      "item_price": 27.75
+    }
+  },
+  {
+    "order_id": "ORD-SA-002370",
+    "order_date": "2026-11-06",
+    "quantity": 5,
+    "country_code": "SA",
+    "store_id": "S092",
+    "item": {
+      "item_id": "I019",
+      "item_type": "Hair Care",
+      "item_category": "Personal Care",
+      "item_price": 16.76
+    }
+  },
+  {
+    "order_id": "ORD-SA-009877",
+    "order_date": "2026-11-06",
+    "quantity": 5,
+    "country_code": "SA",
+    "store_id": "S098",
+    "item": {
+      "item_id": "I016",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 24.07
+    }
+  },
+  {
+    "order_id": "ORD-AE-004035",
+    "order_date": "2026-11-06",
+    "quantity": 2,
+    "country_code": "AE",
+    "store_id": "S080",
+    "item": {
+      "item_id": "I007",
+      "item_type": "Juice",
+      "item_category": "Beverages",
+      "item_price": 7.25
+    }
+  },
+  {
+    "order_id": "ORD-AE-004694",
+    "order_date": "2026-11-06",
+    "quantity": 4,
+    "country_code": "AE",
+    "store_id": "S083",
+    "item": {
+      "item_id": "I011",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 19.37
+    }
+  },
+  {
+    "order_id": "ORD-SA-002753",
+    "order_date": "2026-11-06",
+    "quantity": 9,
+    "country_code": "SA",
+    "store_id": "S087",
+    "item": {
+      "item_id": "I021",
+      "item_type": "Oral Care",
+      "item_category": "Personal Care",
+      "item_price": 16.7
+    }
+  },
+  {
+    "order_id": "ORD-SA-006608",
+    "order_date": "2026-11-06",
+    "quantity": 10,
+    "country_code": "SA",
+    "store_id": "S042",
+    "item": {
+      "item_id": "I005",
+      "item_type": "Beverage Mix",
+      "item_category": "Grocery",
+      "item_price": 18.94
+    }
+  },
+  {
+    "order_id": "ORD-AE-004470",
+    "order_date": "2026-11-06",
+    "quantity": 9,
+    "country_code": "AE",
+    "store_id": "S072",
+    "item": {
+      "item_id": "I017",
+      "item_type": "Kitchenware",
+      "item_category": "Home",
+      "item_price": 12.72
+    }
+  },
+  {
+    "order_id": "ORD-AE-005428",
+    "order_date": "2026-11-06",
+    "quantity": 5,
+    "country_code": "AE",
+    "store_id": "S029",
+    "item": {
+      "item_id": "I011",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 19.37
+    }
+  },
+  {
+    "order_id": "ORD-AE-002675",
+    "order_date": "2026-11-06",
+    "quantity": 7,
+    "country_code": "AE",
+    "store_id": "S026",
+    "item": {
+      "item_id": "I022",
+      "item_type": "Skin Care",
+      "item_category": "Personal Care",
+      "item_price": 14.87
+    }
+  },
+  {
+    "order_id": "ORD-SA-001182",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "SA",
+    "store_id": "S047",
+    "item": {
+      "item_id": "I011",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 19.37
+    }
+  },
+  {
+    "order_id": "ORD-SA-008554",
+    "order_date": "2026-11-06",
+    "quantity": 6,
+    "country_code": "SA",
+    "store_id": "S042",
+    "item": {
+      "item_id": "I001",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 16.71
+    }
+  },
+  {
+    "order_id": "ORD-SA-001550",
+    "order_date": "2026-11-06",
+    "quantity": 2,
+    "country_code": "SA",
+    "store_id": "S043",
+    "item": {
+      "item_id": "I006",
+      "item_type": "Snack",
+      "item_category": "Grocery",
+      "item_price": 17.56
+    }
+  },
+  {
+    "order_id": "ORD-SA-006576",
+    "order_date": "2026-11-06",
+    "quantity": 4,
+    "country_code": "SA",
+    "store_id": "S045",
+    "item": {
+      "item_id": "I005",
+      "item_type": "Beverage Mix",
+      "item_category": "Grocery",
+      "item_price": 18.94
+    }
+  },
+  {
+    "order_id": "ORD-SA-001699",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "SA",
+    "store_id": "S039",
+    "item": {
+      "item_id": "I019",
+      "item_type": "Hair Care",
+      "item_category": "Personal Care",
+      "item_price": 16.76
+    }
+  },
+  {
+    "order_id": "ORD-SA-004126",
+    "order_date": "2026-11-06",
+    "quantity": 10,
+    "country_code": "SA",
+    "store_id": "S040",
+    "item": {
+      "item_id": "I017",
+      "item_type": "Kitchenware",
+      "item_category": "Home",
+      "item_price": 12.72
+    }
+  },
+  {
+    "order_id": "ORD-AE-008957",
+    "order_date": "2026-11-06",
+    "quantity": 4,
+    "country_code": "AE",
+    "store_id": "S029",
+    "item": {
+      "item_id": "I009",
+      "item_type": "Water",
+      "item_category": "Beverages",
+      "item_price": 3.95
+    }
+  },
+  {
+    "order_id": "ORD-AE-009342",
+    "order_date": "2026-11-06",
+    "quantity": 10,
+    "country_code": "AE",
+    "store_id": "S034",
+    "item": {
+      "item_id": "I013",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 9.38
+    }
+  },
+  {
+    "order_id": "ORD-AE-003527",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "AE",
+    "store_id": "S021",
+    "item": {
+      "item_id": "I005",
+      "item_type": "Beverage Mix",
+      "item_category": "Grocery",
+      "item_price": 18.94
+    }
+  },
+  {
+    "order_id": "ORD-AE-008211",
+    "order_date": "2026-11-06",
+    "quantity": 6,
+    "country_code": "AE",
+    "store_id": "S077",
+    "item": {
+      "item_id": "I014",
+      "item_type": "Lighting",
+      "item_category": "Electronics",
+      "item_price": 18.34
+    }
+  },
+  {
+    "order_id": "ORD-AE-009135",
+    "order_date": "2026-11-06",
+    "quantity": 2,
+    "country_code": "AE",
+    "store_id": "S079",
+    "item": {
+      "item_id": "I010",
+      "item_type": "Soft Drink",
+      "item_category": "Beverages",
+      "item_price": 1.21
+    }
+  },
+  {
+    "order_id": "ORD-AE-000070",
+    "order_date": "2026-11-06",
+    "quantity": 10,
+    "country_code": "AE",
+    "store_id": "S022",
+    "item": {
+      "item_id": "I001",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 16.71
+    }
+  },
+  {
+    "order_id": "ORD-SA-009326",
+    "order_date": "2026-11-06",
+    "quantity": 7,
+    "country_code": "SA",
+    "store_id": "S050",
+    "item": {
+      "item_id": "I021",
+      "item_type": "Oral Care",
+      "item_category": "Personal Care",
+      "item_price": 16.7
+    }
+  },
+  {
+    "order_id": "ORD-AE-005917",
+    "order_date": "2026-11-06",
+    "quantity": 5,
+    "country_code": "AE",
+    "store_id": "S035",
+    "item": {
+      "item_id": "I016",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 24.07
+    }
+  },
+  {
+    "order_id": "ORD-AE-000349",
+    "order_date": "2026-11-06",
+    "quantity": 5,
+    "country_code": "AE",
+    "store_id": "S032",
+    "item": {
+      "item_id": "I022",
+      "item_type": "Skin Care",
+      "item_category": "Personal Care",
+      "item_price": 14.87
+    }
+  },
+  {
+    "order_id": "ORD-AE-004048",
+    "order_date": "2026-11-06",
+    "quantity": 2,
+    "country_code": "AE",
+    "store_id": "S071",
+    "item": {
+      "item_id": "I020",
+      "item_type": "Body Care",
+      "item_category": "Personal Care",
+      "item_price": 3.11
+    }
+  },
+  {
+    "order_id": "ORD-SA-006094",
+    "order_date": "2026-11-06",
+    "quantity": 4,
+    "country_code": "SA",
+    "store_id": "S098",
+    "item": {
+      "item_id": "I008",
+      "item_type": "Soft Drink",
+      "item_category": "Beverages",
+      "item_price": 1.61
+    }
+  },
+  {
+    "order_id": "ORD-AE-002273",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "AE",
+    "store_id": "S078",
+    "item": {
+      "item_id": "I018",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 25.62
+    }
+  },
+  {
+    "order_id": "ORD-SA-005218",
+    "order_date": "2026-11-06",
+    "quantity": 3,
+    "country_code": "SA",
+    "store_id": "S042",
+    "item": {
+      "item_id": "I008",
+      "item_type": "Soft Drink",
+      "item_category": "Beverages",
+      "item_price": 1.61
+    }
+  },
+  {
+    "order_id": "ORD-AE-002716",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "AE",
+    "store_id": "S030",
+    "item": {
+      "item_id": "I016",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 24.07
+    }
+  },
+  {
+    "order_id": "ORD-SA-004253",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "SA",
+    "store_id": "S049",
+    "item": {
+      "item_id": "I011",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 19.37
+    }
+  },
+  {
+    "order_id": "ORD-AE-002425",
+    "order_date": "2026-11-06",
+    "quantity": 6,
+    "country_code": "AE",
+    "store_id": "S071",
+    "item": {
+      "item_id": "I001",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 16.71
+    }
+  },
+  {
+    "order_id": "ORD-AE-007830",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "AE",
+    "store_id": "S081",
+    "item": {
+      "item_id": "I017",
+      "item_type": "Kitchenware",
+      "item_category": "Home",
+      "item_price": 12.72
+    }
+  },
+  {
+    "order_id": "ORD-AE-003051",
+    "order_date": "2026-11-06",
+    "quantity": 9,
+    "country_code": "AE",
+    "store_id": "S080",
+    "item": {
+      "item_id": "I005",
+      "item_type": "Beverage Mix",
+      "item_category": "Grocery",
+      "item_price": 18.94
+    }
+  },
+  {
+    "order_id": "ORD-AE-004346",
+    "order_date": "2026-11-06",
+    "quantity": 5,
+    "country_code": "AE",
+    "store_id": "S029",
+    "item": {
+      "item_id": "I001",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 16.71
+    }
+  },
+  {
+    "order_id": "ORD-SA-004763",
+    "order_date": "2026-11-06",
+    "quantity": 5,
+    "country_code": "SA",
+    "store_id": "S039",
+    "item": {
+      "item_id": "I018",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 25.62
+    }
+  },
+  {
+    "order_id": "ORD-SA-002665",
+    "order_date": "2026-11-06",
+    "quantity": 5,
+    "country_code": "SA",
+    "store_id": "S094",
+    "item": {
+      "item_id": "I014",
+      "item_type": "Lighting",
+      "item_category": "Electronics",
+      "item_price": 18.34
+    }
+  },
+  {
+    "order_id": "ORD-SA-004349",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "SA",
+    "store_id": "S050",
+    "item": {
+      "item_id": "I002",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 2.58
+    }
+  },
+  {
+    "order_id": "ORD-AE-001224",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "AE",
+    "store_id": "S081",
+    "item": {
+      "item_id": "I021",
+      "item_type": "Oral Care",
+      "item_category": "Personal Care",
+      "item_price": 16.7
+    }
+  },
+  {
+    "order_id": "ORD-AE-003821",
+    "order_date": "2026-11-06",
+    "quantity": 5,
+    "country_code": "AE",
+    "store_id": "S023",
+    "item": {
+      "item_id": "I018",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 25.62
+    }
+  },
+  {
+    "order_id": "ORD-AE-005923",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "AE",
+    "store_id": "S023",
+    "item": {
+      "item_id": "I013",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 9.38
+    }
+  },
+  {
+    "order_id": "ORD-AE-005418",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "AE",
+    "store_id": "S028",
+    "item": {
+      "item_id": "I020",
+      "item_type": "Body Care",
+      "item_category": "Personal Care",
+      "item_price": 3.11
+    }
+  },
+  {
+    "order_id": "ORD-SA-009039",
+    "order_date": "2026-11-06",
+    "quantity": 9,
+    "country_code": "SA",
+    "store_id": "S096",
+    "item": {
+      "item_id": "I001",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 16.71
+    }
+  },
+  {
+    "order_id": "ORD-AE-004530",
+    "order_date": "2026-11-06",
+    "quantity": 6,
+    "country_code": "AE",
+    "store_id": "S072",
+    "item": {
+      "item_id": "I012",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 34.28
+    }
+  },
+  {
+    "order_id": "ORD-SA-006868",
+    "order_date": "2026-11-06",
+    "quantity": 2,
+    "country_code": "SA",
+    "store_id": "S096",
+    "item": {
+      "item_id": "I009",
+      "item_type": "Water",
+      "item_category": "Beverages",
+      "item_price": 3.95
+    }
+  },
+  {
+    "order_id": "ORD-AE-004392",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "AE",
+    "store_id": "S079",
+    "item": {
+      "item_id": "I004",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 7.13
+    }
+  },
+  {
+    "order_id": "ORD-AE-007531",
+    "order_date": "2026-11-06",
+    "quantity": 9,
+    "country_code": "AE",
+    "store_id": "S076",
+    "item": {
+      "item_id": "I018",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 25.62
+    }
+  },
+  {
+    "order_id": "ORD-SA-002129",
+    "order_date": "2026-11-06",
+    "quantity": 7,
+    "country_code": "SA",
+    "store_id": "S041",
+    "item": {
+      "item_id": "I020",
+      "item_type": "Body Care",
+      "item_category": "Personal Care",
+      "item_price": 3.11
+    }
+  },
+  {
+    "order_id": "ORD-AE-000514",
+    "order_date": "2026-11-06",
+    "quantity": 6,
+    "country_code": "AE",
+    "store_id": "S074",
+    "item": {
+      "item_id": "I019",
+      "item_type": "Hair Care",
+      "item_category": "Personal Care",
+      "item_price": 16.76
+    }
+  },
+  {
+    "order_id": "ORD-SA-004553",
+    "order_date": "2026-11-06",
+    "quantity": 4,
+    "country_code": "SA",
+    "store_id": "S049",
+    "item": {
+      "item_id": "I003",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 8.33
+    }
+  },
+  {
+    "order_id": "ORD-SA-007834",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "SA",
+    "store_id": "S091",
+    "item": {
+      "item_id": "I017",
+      "item_type": "Kitchenware",
+      "item_category": "Home",
+      "item_price": 12.72
+    }
+  },
+  {
+    "order_id": "ORD-AE-005185",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "AE",
+    "store_id": "S035",
+    "item": {
+      "item_id": "I019",
+      "item_type": "Hair Care",
+      "item_category": "Personal Care",
+      "item_price": 16.76
+    }
+  },
+  {
+    "order_id": "ORD-AE-004879",
+    "order_date": "2026-11-06",
+    "quantity": 7,
+    "country_code": "AE",
+    "store_id": "S085",
+    "item": {
+      "item_id": "I022",
+      "item_type": "Skin Care",
+      "item_category": "Personal Care",
+      "item_price": 14.87
+    }
+  },
+  {
+    "order_id": "ORD-AE-002403",
+    "order_date": "2026-11-06",
+    "quantity": 2,
+    "country_code": "AE",
+    "store_id": "S024",
+    "item": {
+      "item_id": "I003",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 8.33
+    }
+  },
+  {
+    "order_id": "ORD-SA-001726",
+    "order_date": "2026-11-06",
+    "quantity": 4,
+    "country_code": "SA",
+    "store_id": "S036",
+    "item": {
+      "item_id": "I018",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 25.62
+    }
+  },
+  {
+    "order_id": "ORD-AE-005603",
+    "order_date": "2026-11-06",
+    "quantity": 10,
+    "country_code": "AE",
+    "store_id": "S034",
+    "item": {
+      "item_id": "I020",
+      "item_type": "Body Care",
+      "item_category": "Personal Care",
+      "item_price": 3.11
+    }
+  },
+  {
+    "order_id": "ORD-SA-000280",
+    "order_date": "2026-11-06",
+    "quantity": 9,
+    "country_code": "SA",
+    "store_id": "S097",
+    "item": {
+      "item_id": "I017",
+      "item_type": "Kitchenware",
+      "item_category": "Home",
+      "item_price": 12.72
+    }
+  },
+  {
+    "order_id": "ORD-SA-000320",
+    "order_date": "2026-11-06",
+    "quantity": 4,
+    "country_code": "SA",
+    "store_id": "S040",
+    "item": {
+      "item_id": "I013",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 9.38
+    }
+  },
+  {
+    "order_id": "ORD-SA-000203",
+    "order_date": "2026-11-06",
+    "quantity": 4,
+    "country_code": "SA",
+    "store_id": "S094",
+    "item": {
+      "item_id": "I001",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 16.71
+    }
+  },
+  {
+    "order_id": "ORD-AE-006892",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "AE",
+    "store_id": "S077",
+    "item": {
+      "item_id": "I022",
+      "item_type": "Skin Care",
+      "item_category": "Personal Care",
+      "item_price": 14.87
+    }
+  },
+  {
+    "order_id": "ORD-AE-009805",
+    "order_date": "2026-11-06",
+    "quantity": 2,
+    "country_code": "AE",
+    "store_id": "S082",
+    "item": {
+      "item_id": "I012",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 34.28
+    }
+  },
+  {
+    "order_id": "ORD-SA-009746",
+    "order_date": "2026-11-06",
+    "quantity": 9,
+    "country_code": "SA",
+    "store_id": "S047",
+    "item": {
+      "item_id": "I016",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 24.07
+    }
+  },
+  {
+    "order_id": "ORD-AE-004200",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "AE",
+    "store_id": "S027",
+    "item": {
+      "item_id": "I009",
+      "item_type": "Water",
+      "item_category": "Beverages",
+      "item_price": 3.95
+    }
+  },
+  {
+    "order_id": "ORD-SA-001107",
+    "order_date": "2026-11-06",
+    "quantity": 9,
+    "country_code": "SA",
+    "store_id": "S037",
+    "item": {
+      "item_id": "I004",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 7.13
+    }
+  },
+  {
+    "order_id": "ORD-AE-006550",
+    "order_date": "2026-11-06",
+    "quantity": 2,
+    "country_code": "AE",
+    "store_id": "S028",
+    "item": {
+      "item_id": "I015",
+      "item_type": "Cleaning",
+      "item_category": "Home",
+      "item_price": 27.75
+    }
+  },
+  {
+    "order_id": "ORD-AE-003673",
+    "order_date": "2026-11-06",
+    "quantity": 6,
+    "country_code": "AE",
+    "store_id": "S030",
+    "item": {
+      "item_id": "I011",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 19.37
+    }
+  },
+  {
+    "order_id": "ORD-SA-005929",
+    "order_date": "2026-11-06",
+    "quantity": 2,
+    "country_code": "SA",
+    "store_id": "S095",
+    "item": {
+      "item_id": "I019",
+      "item_type": "Hair Care",
+      "item_category": "Personal Care",
+      "item_price": 16.76
+    }
+  },
+  {
+    "order_id": "ORD-SA-008713",
+    "order_date": "2026-11-06",
+    "quantity": 5,
+    "country_code": "SA",
+    "store_id": "S095",
+    "item": {
+      "item_id": "I003",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 8.33
+    }
+  },
+  {
+    "order_id": "ORD-SA-006145",
+    "order_date": "2026-11-06",
+    "quantity": 5,
+    "country_code": "SA",
+    "store_id": "S038",
+    "item": {
+      "item_id": "I012",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 34.28
+    }
+  },
+  {
+    "order_id": "ORD-SA-003091",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "SA",
+    "store_id": "S086",
+    "item": {
+      "item_id": "I022",
+      "item_type": "Skin Care",
+      "item_category": "Personal Care",
+      "item_price": 14.87
+    }
+  },
+  {
+    "order_id": "ORD-SA-006061",
+    "order_date": "2026-11-06",
+    "quantity": 10,
+    "country_code": "SA",
+    "store_id": "S039",
+    "item": {
+      "item_id": "I022",
+      "item_type": "Skin Care",
+      "item_category": "Personal Care",
+      "item_price": 14.87
+    }
+  },
+  {
+    "order_id": "ORD-SA-003412",
+    "order_date": "2026-11-06",
+    "quantity": 10,
+    "country_code": "SA",
+    "store_id": "S090",
+    "item": {
+      "item_id": "I013",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 9.38
+    }
+  },
+  {
+    "order_id": "ORD-SA-007840",
+    "order_date": "2026-11-06",
+    "quantity": 3,
+    "country_code": "SA",
+    "store_id": "S091",
+    "item": {
+      "item_id": "I004",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 7.13
+    }
+  },
+  {
+    "order_id": "ORD-AE-004409",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "AE",
+    "store_id": "S023",
+    "item": {
+      "item_id": "I012",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 34.28
+    }
+  },
+  {
+    "order_id": "ORD-AE-009187",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "AE",
+    "store_id": "S077",
+    "item": {
+      "item_id": "I022",
+      "item_type": "Skin Care",
+      "item_category": "Personal Care",
+      "item_price": 14.87
+    }
+  },
+  {
+    "order_id": "ORD-AE-006961",
+    "order_date": "2026-11-06",
+    "quantity": 7,
+    "country_code": "AE",
+    "store_id": "S075",
+    "item": {
+      "item_id": "I016",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 24.07
+    }
+  },
+  {
+    "order_id": "ORD-SA-000524",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "SA",
+    "store_id": "S038",
+    "item": {
+      "item_id": "I003",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 8.33
+    }
+  },
+  {
+    "order_id": "ORD-AE-000844",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "AE",
+    "store_id": "S035",
+    "item": {
+      "item_id": "I004",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 7.13
+    }
+  },
+  {
+    "order_id": "ORD-SA-002577",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "SA",
+    "store_id": "S036",
+    "item": {
+      "item_id": "I009",
+      "item_type": "Water",
+      "item_category": "Beverages",
+      "item_price": 3.95
+    }
+  },
+  {
+    "order_id": "ORD-AE-005744",
+    "order_date": "2026-11-06",
+    "quantity": 6,
+    "country_code": "AE",
+    "store_id": "S071",
+    "item": {
+      "item_id": "I014",
+      "item_type": "Lighting",
+      "item_category": "Electronics",
+      "item_price": 18.34
+    }
+  },
+  {
+    "order_id": "ORD-AE-004419",
+    "order_date": "2026-11-06",
+    "quantity": 6,
+    "country_code": "AE",
+    "store_id": "S034",
+    "item": {
+      "item_id": "I002",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 2.58
+    }
+  },
+  {
+    "order_id": "ORD-SA-004380",
+    "order_date": "2026-11-06",
+    "quantity": 10,
+    "country_code": "SA",
+    "store_id": "S040",
+    "item": {
+      "item_id": "I012",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 34.28
+    }
+  },
+  {
+    "order_id": "ORD-AE-001087",
+    "order_date": "2026-11-06",
+    "quantity": 7,
+    "country_code": "AE",
+    "store_id": "S076",
+    "item": {
+      "item_id": "I016",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 24.07
+    }
+  },
+  {
+    "order_id": "ORD-AE-004342",
+    "order_date": "2026-11-06",
+    "quantity": 4,
+    "country_code": "AE",
+    "store_id": "S021",
+    "item": {
+      "item_id": "I019",
+      "item_type": "Hair Care",
+      "item_category": "Personal Care",
+      "item_price": 16.76
+    }
+  },
+  {
+    "order_id": "ORD-AE-000341",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "AE",
+    "store_id": "S027",
+    "item": {
+      "item_id": "I011",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 19.37
+    }
+  },
+  {
+    "order_id": "ORD-AE-004703",
+    "order_date": "2026-11-06",
+    "quantity": 10,
+    "country_code": "AE",
+    "store_id": "S084",
+    "item": {
+      "item_id": "I008",
+      "item_type": "Soft Drink",
+      "item_category": "Beverages",
+      "item_price": 1.61
+    }
+  },
+  {
+    "order_id": "ORD-AE-002447",
+    "order_date": "2026-11-06",
+    "quantity": 10,
+    "country_code": "AE",
+    "store_id": "S033",
+    "item": {
+      "item_id": "I004",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 7.13
+    }
+  },
+  {
+    "order_id": "ORD-AE-006308",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "AE",
+    "store_id": "S030",
+    "item": {
+      "item_id": "I015",
+      "item_type": "Cleaning",
+      "item_category": "Home",
+      "item_price": 27.75
+    }
+  },
+  {
+    "order_id": "ORD-SA-009288",
+    "order_date": "2026-11-06",
+    "quantity": 4,
+    "country_code": "SA",
+    "store_id": "S096",
+    "item": {
+      "item_id": "I022",
+      "item_type": "Skin Care",
+      "item_category": "Personal Care",
+      "item_price": 14.87
+    }
+  },
+  {
+    "order_id": "ORD-SA-004779",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "SA",
+    "store_id": "S097",
+    "item": {
+      "item_id": "I002",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 2.58
+    }
+  },
+  {
+    "order_id": "ORD-SA-001105",
+    "order_date": "2026-11-06",
+    "quantity": 6,
+    "country_code": "SA",
+    "store_id": "S089",
+    "item": {
+      "item_id": "I021",
+      "item_type": "Oral Care",
+      "item_category": "Personal Care",
+      "item_price": 16.7
+    }
+  },
+  {
+    "order_id": "ORD-AE-007804",
+    "order_date": "2026-11-06",
+    "quantity": 10,
+    "country_code": "AE",
+    "store_id": "S033",
+    "item": {
+      "item_id": "I014",
+      "item_type": "Lighting",
+      "item_category": "Electronics",
+      "item_price": 18.34
+    }
+  },
+  {
+    "order_id": "ORD-AE-002284",
+    "order_date": "2026-11-06",
+    "quantity": 4,
+    "country_code": "AE",
+    "store_id": "S021",
+    "item": {
+      "item_id": "I018",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 25.62
+    }
+  },
+  {
+    "order_id": "ORD-AE-003197",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "AE",
+    "store_id": "S034",
+    "item": {
+      "item_id": "I011",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 19.37
+    }
+  },
+  {
+    "order_id": "ORD-SA-008979",
+    "order_date": "2026-11-06",
+    "quantity": 10,
+    "country_code": "SA",
+    "store_id": "S049",
+    "item": {
+      "item_id": "I008",
+      "item_type": "Soft Drink",
+      "item_category": "Beverages",
+      "item_price": 1.61
+    }
+  },
+  {
+    "order_id": "ORD-SA-008023",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "SA",
+    "store_id": "S037",
+    "item": {
+      "item_id": "I012",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 34.28
+    }
+  },
+  {
+    "order_id": "ORD-AE-005760",
+    "order_date": "2026-11-06",
+    "quantity": 3,
+    "country_code": "AE",
+    "store_id": "S027",
+    "item": {
+      "item_id": "I015",
+      "item_type": "Cleaning",
+      "item_category": "Home",
+      "item_price": 27.75
+    }
+  },
+  {
+    "order_id": "ORD-AE-001735",
+    "order_date": "2026-11-06",
+    "quantity": 3,
+    "country_code": "AE",
+    "store_id": "S033",
+    "item": {
+      "item_id": "I019",
+      "item_type": "Hair Care",
+      "item_category": "Personal Care",
+      "item_price": 16.76
+    }
+  },
+  {
+    "order_id": "ORD-SA-002167",
+    "order_date": "2026-11-06",
+    "quantity": 10,
+    "country_code": "SA",
+    "store_id": "S046",
+    "item": {
+      "item_id": "I014",
+      "item_type": "Lighting",
+      "item_category": "Electronics",
+      "item_price": 18.34
+    }
+  },
+  {
+    "order_id": "ORD-SA-008924",
+    "order_date": "2026-11-06",
+    "quantity": 2,
+    "country_code": "SA",
+    "store_id": "S043",
+    "item": {
+      "item_id": "I010",
+      "item_type": "Soft Drink",
+      "item_category": "Beverages",
+      "item_price": 1.21
+    }
+  },
+  {
+    "order_id": "ORD-AE-006227",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "AE",
+    "store_id": "S081",
+    "item": {
+      "item_id": "I019",
+      "item_type": "Hair Care",
+      "item_category": "Personal Care",
+      "item_price": 16.76
+    }
+  },
+  {
+    "order_id": "ORD-SA-009490",
+    "order_date": "2026-11-06",
+    "quantity": 6,
+    "country_code": "SA",
+    "store_id": "S089",
+    "item": {
+      "item_id": "I020",
+      "item_type": "Body Care",
+      "item_category": "Personal Care",
+      "item_price": 3.11
+    }
+  },
+  {
+    "order_id": "ORD-SA-006777",
+    "order_date": "2026-11-06",
+    "quantity": 7,
+    "country_code": "SA",
+    "store_id": "S043",
+    "item": {
+      "item_id": "I006",
+      "item_type": "Snack",
+      "item_category": "Grocery",
+      "item_price": 17.56
+    }
+  },
+  {
+    "order_id": "ORD-AE-004437",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "AE",
+    "store_id": "S025",
+    "item": {
+      "item_id": "I019",
+      "item_type": "Hair Care",
+      "item_category": "Personal Care",
+      "item_price": 16.76
+    }
+  },
+  {
+    "order_id": "ORD-AE-008749",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "AE",
+    "store_id": "S081",
+    "item": {
+      "item_id": "I015",
+      "item_type": "Cleaning",
+      "item_category": "Home",
+      "item_price": 27.75
+    }
+  },
+  {
+    "order_id": "ORD-SA-004100",
+    "order_date": "2026-11-06",
+    "quantity": 4,
+    "country_code": "SA",
+    "store_id": "S095",
+    "item": {
+      "item_id": "I017",
+      "item_type": "Kitchenware",
+      "item_category": "Home",
+      "item_price": 12.72
+    }
+  },
+  {
+    "order_id": "ORD-SA-001627",
+    "order_date": "2026-11-06",
+    "quantity": 2,
+    "country_code": "SA",
+    "store_id": "S094",
+    "item": {
+      "item_id": "I012",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 34.28
+    }
+  },
+  {
+    "order_id": "ORD-AE-007924",
+    "order_date": "2026-11-06",
+    "quantity": 2,
+    "country_code": "AE",
+    "store_id": "S079",
+    "item": {
+      "item_id": "I020",
+      "item_type": "Body Care",
+      "item_category": "Personal Care",
+      "item_price": 3.11
+    }
+  },
+  {
+    "order_id": "ORD-SA-002560",
+    "order_date": "2026-11-06",
+    "quantity": 7,
+    "country_code": "SA",
+    "store_id": "S096",
+    "item": {
+      "item_id": "I015",
+      "item_type": "Cleaning",
+      "item_category": "Home",
+      "item_price": 27.75
+    }
+  },
+  {
+    "order_id": "ORD-AE-004299",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "AE",
+    "store_id": "S080",
+    "item": {
+      "item_id": "I012",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 34.28
+    }
+  },
+  {
+    "order_id": "ORD-AE-006646",
+    "order_date": "2026-11-06",
+    "quantity": 7,
+    "country_code": "AE",
+    "store_id": "S026",
+    "item": {
+      "item_id": "I006",
+      "item_type": "Snack",
+      "item_category": "Grocery",
+      "item_price": 17.56
+    }
+  },
+  {
+    "order_id": "ORD-AE-001459",
+    "order_date": "2026-11-06",
+    "quantity": 7,
+    "country_code": "AE",
+    "store_id": "S030",
+    "item": {
+      "item_id": "I021",
+      "item_type": "Oral Care",
+      "item_category": "Personal Care",
+      "item_price": 16.7
+    }
+  },
+  {
+    "order_id": "ORD-SA-005899",
+    "order_date": "2026-11-06",
+    "quantity": 5,
+    "country_code": "SA",
+    "store_id": "S039",
+    "item": {
+      "item_id": "I022",
+      "item_type": "Skin Care",
+      "item_category": "Personal Care",
+      "item_price": 14.87
+    }
+  },
+  {
+    "order_id": "ORD-AE-005948",
+    "order_date": "2026-11-06",
+    "quantity": 6,
+    "country_code": "AE",
+    "store_id": "S021",
+    "item": {
+      "item_id": "I013",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 9.38
+    }
+  },
+  {
+    "order_id": "ORD-AE-007191",
+    "order_date": "2026-11-06",
+    "quantity": 2,
+    "country_code": "AE",
+    "store_id": "S031",
+    "item": {
+      "item_id": "I007",
+      "item_type": "Juice",
+      "item_category": "Beverages",
+      "item_price": 7.25
+    }
+  },
+  {
+    "order_id": "ORD-AE-000951",
+    "order_date": "2026-11-06",
+    "quantity": 3,
+    "country_code": "AE",
+    "store_id": "S077",
+    "item": {
+      "item_id": "I001",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 16.71
+    }
+  },
+  {
+    "order_id": "ORD-AE-007494",
+    "order_date": "2026-11-06",
+    "quantity": 6,
+    "country_code": "AE",
+    "store_id": "S071",
+    "item": {
+      "item_id": "I001",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 16.71
+    }
+  },
+  {
+    "order_id": "ORD-AE-007170",
+    "order_date": "2026-11-06",
+    "quantity": 6,
+    "country_code": "AE",
+    "store_id": "S024",
+    "item": {
+      "item_id": "I011",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 19.37
+    }
+  },
+  {
+    "order_id": "ORD-AE-008590",
+    "order_date": "2026-11-06",
+    "quantity": 7,
+    "country_code": "AE",
+    "store_id": "S035",
+    "item": {
+      "item_id": "I010",
+      "item_type": "Soft Drink",
+      "item_category": "Beverages",
+      "item_price": 1.21
+    }
+  },
+  {
+    "order_id": "ORD-AE-008667",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "AE",
+    "store_id": "S076",
+    "item": {
+      "item_id": "I002",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 2.58
+    }
+  },
+  {
+    "order_id": "ORD-AE-009671",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "AE",
+    "store_id": "S031",
+    "item": {
+      "item_id": "I017",
+      "item_type": "Kitchenware",
+      "item_category": "Home",
+      "item_price": 12.72
+    }
+  },
+  {
+    "order_id": "ORD-AE-000767",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "AE",
+    "store_id": "S076",
+    "item": {
+      "item_id": "I017",
+      "item_type": "Kitchenware",
+      "item_category": "Home",
+      "item_price": 12.72
+    }
+  },
+  {
+    "order_id": "ORD-SA-001903",
+    "order_date": "2026-11-06",
+    "quantity": 3,
+    "country_code": "SA",
+    "store_id": "S042",
+    "item": {
+      "item_id": "I015",
+      "item_type": "Cleaning",
+      "item_category": "Home",
+      "item_price": 27.75
+    }
+  },
+  {
+    "order_id": "ORD-SA-006632",
+    "order_date": "2026-11-06",
+    "quantity": 10,
+    "country_code": "SA",
+    "store_id": "S043",
+    "item": {
+      "item_id": "I017",
+      "item_type": "Kitchenware",
+      "item_category": "Home",
+      "item_price": 12.72
+    }
+  },
+  {
+    "order_id": "ORD-SA-003473",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "SA",
+    "store_id": "S041",
+    "item": {
+      "item_id": "I022",
+      "item_type": "Skin Care",
+      "item_category": "Personal Care",
+      "item_price": 14.87
+    }
+  },
+  {
+    "order_id": "ORD-SA-009170",
+    "order_date": "2026-11-06",
+    "quantity": 7,
+    "country_code": "SA",
+    "store_id": "S090",
+    "item": {
+      "item_id": "I018",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 25.62
+    }
+  },
+  {
+    "order_id": "ORD-SA-006896",
+    "order_date": "2026-11-06",
+    "quantity": 10,
+    "country_code": "SA",
+    "store_id": "S041",
+    "item": {
+      "item_id": "I002",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 2.58
+    }
+  },
+  {
+    "order_id": "ORD-SA-005449",
+    "order_date": "2026-11-06",
+    "quantity": 5,
+    "country_code": "SA",
+    "store_id": "S039",
+    "item": {
+      "item_id": "I004",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 7.13
+    }
+  },
+  {
+    "order_id": "ORD-SA-008205",
+    "order_date": "2026-11-06",
+    "quantity": 4,
+    "country_code": "SA",
+    "store_id": "S039",
+    "item": {
+      "item_id": "I006",
+      "item_type": "Snack",
+      "item_category": "Grocery",
+      "item_price": 17.56
+    }
+  },
+  {
+    "order_id": "ORD-SA-002835",
+    "order_date": "2026-11-06",
+    "quantity": 2,
+    "country_code": "SA",
+    "store_id": "S095",
+    "item": {
+      "item_id": "I006",
+      "item_type": "Snack",
+      "item_category": "Grocery",
+      "item_price": 17.56
+    }
+  },
+  {
+    "order_id": "ORD-SA-002616",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "SA",
+    "store_id": "S098",
+    "item": {
+      "item_id": "I022",
+      "item_type": "Skin Care",
+      "item_category": "Personal Care",
+      "item_price": 14.87
+    }
+  },
+  {
+    "order_id": "ORD-SA-000993",
+    "order_date": "2026-11-06",
+    "quantity": 6,
+    "country_code": "SA",
+    "store_id": "S049",
+    "item": {
+      "item_id": "I005",
+      "item_type": "Beverage Mix",
+      "item_category": "Grocery",
+      "item_price": 18.94
+    }
+  },
+  {
+    "order_id": "ORD-AE-008574",
+    "order_date": "2026-11-06",
+    "quantity": 10,
+    "country_code": "AE",
+    "store_id": "S029",
+    "item": {
+      "item_id": "I002",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 2.58
+    }
+  },
+  {
+    "order_id": "ORD-AE-006498",
+    "order_date": "2026-11-06",
+    "quantity": 3,
+    "country_code": "AE",
+    "store_id": "S034",
+    "item": {
+      "item_id": "I008",
+      "item_type": "Soft Drink",
+      "item_category": "Beverages",
+      "item_price": 1.61
+    }
+  },
+  {
+    "order_id": "ORD-SA-004086",
+    "order_date": "2026-11-06",
+    "quantity": -3,
+    "country_code": "SA",
+    "store_id": "S099",
+    "item": {
+      "item_id": "I003",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 8.33
+    }
+  },
+  {
+    "order_id": "ORD-AE-000554",
+    "order_date": "2026-11-06",
+    "quantity": 7,
+    "country_code": "AE",
+    "store_id": "S021",
+    "item": {
+      "item_id": "I001",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 16.71
+    }
+  },
+  {
+    "order_id": "ORD-AE-005273",
+    "order_date": "2026-11-06",
+    "quantity": 4,
+    "country_code": "AE",
+    "store_id": "S034",
+    "item": {
+      "item_id": "I013",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 9.38
+    }
+  },
+  {
+    "order_id": "ORD-AE-008693",
+    "order_date": "2026-11-06",
+    "quantity": 6,
+    "country_code": "AE",
+    "store_id": "S025",
+    "item": {
+      "item_id": "I010",
+      "item_type": "Soft Drink",
+      "item_category": "Beverages",
+      "item_price": 1.21
+    }
+  },
+  {
+    "order_id": "ORD-SA-002973",
+    "order_date": "2026-11-06",
+    "quantity": 9,
+    "country_code": "SA",
+    "store_id": "S097",
+    "item": {
+      "item_id": "I018",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 25.62
+    }
+  },
+  {
+    "order_id": "ORD-AE-007507",
+    "order_date": "2026-11-06",
+    "quantity": 5,
+    "country_code": "AE",
+    "store_id": "S072",
+    "item": {
+      "item_id": "I006",
+      "item_type": "Snack",
+      "item_category": "Grocery",
+      "item_price": 17.56
+    }
+  },
+  {
+    "order_id": "ORD-AE-006435",
+    "order_date": "2026-11-06",
+    "quantity": 5,
+    "country_code": "AE",
+    "store_id": "S073",
+    "item": {
+      "item_id": "I013",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 9.38
+    }
+  },
+  {
+    "order_id": "ORD-AE-003912",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "AE",
+    "store_id": "S024",
+    "item": {
+      "item_id": "I002",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 2.58
+    }
+  },
+  {
+    "order_id": "ORD-SA-008788",
+    "order_date": "2026-11-06",
+    "quantity": 9,
+    "country_code": "SA",
+    "store_id": "S039",
+    "item": {
+      "item_id": "I018",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 25.62
+    }
+  },
+  {
+    "order_id": "ORD-AE-002580",
+    "order_date": "2026-11-06",
+    "quantity": 9,
+    "country_code": "AE",
+    "store_id": "S027",
+    "item": {
+      "item_id": "I017",
+      "item_type": "Kitchenware",
+      "item_category": "Home",
+      "item_price": 12.72
+    }
+  },
+  {
+    "order_id": "ORD-SA-000685",
+    "order_date": "2026-11-06",
+    "quantity": 7,
+    "country_code": "SA",
+    "store_id": "S040",
+    "item": {
+      "item_id": "I010",
+      "item_type": "Soft Drink",
+      "item_category": "Beverages",
+      "item_price": 1.21
+    }
+  },
+  {
+    "order_id": "ORD-AE-008360",
+    "order_date": "2026-11-06",
+    "quantity": 4,
+    "country_code": "AE",
+    "store_id": "S034",
+    "item": {
+      "item_id": "I019",
+      "item_type": "Hair Care",
+      "item_category": "Personal Care",
+      "item_price": 16.76
+    }
+  },
+  {
+    "order_id": "ORD-AE-001513",
+    "order_date": "2026-11-06",
+    "quantity": 7,
+    "country_code": "AE",
+    "store_id": "S024",
+    "item": {
+      "item_id": "I014",
+      "item_type": "Lighting",
+      "item_category": "Electronics",
+      "item_price": 18.34
+    }
+  },
+  {
+    "order_id": "ORD-SA-006870",
+    "order_date": "2026-11-06",
+    "quantity": 4,
+    "country_code": "SA",
+    "store_id": "S050",
+    "item": {
+      "item_id": "I006",
+      "item_type": "Snack",
+      "item_category": "Grocery",
+      "item_price": 17.56
+    }
+  },
+  {
+    "order_id": "ORD-AE-008243",
+    "order_date": "2026-11-06",
+    "quantity": 3,
+    "country_code": "AE",
+    "store_id": "S022",
+    "item": {
+      "item_id": "I008",
+      "item_type": "Soft Drink",
+      "item_category": "Beverages",
+      "item_price": 1.61
+    }
+  },
+  {
+    "order_id": "ORD-AE-001477",
+    "order_date": "2026-11-06",
+    "quantity": 5,
+    "country_code": "AE",
+    "store_id": "S030",
+    "item": {
+      "item_id": "I012",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 34.28
+    }
+  },
+  {
+    "order_id": "ORD-SA-006134",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "SA",
+    "store_id": "S039",
+    "item": {
+      "item_id": "I009",
+      "item_type": "Water",
+      "item_category": "Beverages",
+      "item_price": 3.95
+    }
+  },
+  {
+    "order_id": "ORD-SA-005339",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "SA",
+    "store_id": "S093",
+    "item": {
+      "item_id": "I014",
+      "item_type": "Lighting",
+      "item_category": "Electronics",
+      "item_price": 18.34
+    }
+  },
+  {
+    "order_id": "ORD-AE-000516",
+    "order_date": "2026-11-06",
+    "quantity": 4,
+    "country_code": "AE",
+    "store_id": "S082",
+    "item": {
+      "item_id": "I019",
+      "item_type": "Hair Care",
+      "item_category": "Personal Care",
+      "item_price": 16.76
+    }
+  },
+  {
+    "order_id": "ORD-AE-002359",
+    "order_date": "2026-11-06",
+    "quantity": 7,
+    "country_code": "AE",
+    "store_id": "S080",
+    "item": {
+      "item_id": "I002",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 2.58
+    }
+  },
+  {
+    "order_id": "ORD-AE-003644",
+    "order_date": "2026-11-06",
+    "quantity": 5,
+    "country_code": "AE",
+    "store_id": "S078",
+    "item": {
+      "item_id": "I019",
+      "item_type": "Hair Care",
+      "item_category": "Personal Care",
+      "item_price": 16.76
+    }
+  },
+  {
+    "order_id": "ORD-AE-000298",
+    "order_date": "2026-11-06",
+    "quantity": 1,
+    "country_code": "AE",
+    "store_id": "S076",
+    "item": {
+      "item_id": "I013",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 9.38
+    }
+  },
+  {
+    "order_id": "ORD-SA-000045",
+    "order_date": "2026-11-06",
+    "quantity": 3,
+    "country_code": "SA",
+    "store_id": "S039",
+    "item": {
+      "item_id": "I007",
+      "item_type": "Juice",
+      "item_category": "Beverages",
+      "item_price": 7.25
+    }
+  },
+  {
+    "order_id": "ORD-SA-005941",
+    "order_date": "2026-11-06",
+    "quantity": 5,
+    "country_code": "SA",
+    "store_id": "S092",
+    "item": {
+      "item_id": "I016",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 24.07
+    }
+  },
+  {
+    "order_id": "ORD-AE-000493",
+    "order_date": "2026-11-06",
+    "quantity": 3,
+    "country_code": "AE",
+    "store_id": "S021",
+    "item": {
+      "item_id": "I019",
+      "item_type": "Hair Care",
+      "item_category": "Personal Care",
+      "item_price": 16.76
+    }
+  },
+  {
+    "order_id": "ORD-SA-002036",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "SA",
+    "store_id": "S039",
+    "item": {
+      "item_id": "I011",
+      "item_type": "Accessory",
+      "item_category": "Electronics",
+      "item_price": 19.37
+    }
+  },
+  {
+    "order_id": "ORD-SA-005893",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "SA",
+    "store_id": "S050",
+    "item": {
+      "item_id": "I017",
+      "item_type": "Kitchenware",
+      "item_category": "Home",
+      "item_price": 12.72
+    }
+  },
+  {
+    "order_id": "ORD-AE-009189",
+    "order_date": "2026-11-06",
+    "quantity": 2,
+    "country_code": "AE",
+    "store_id": "S075",
+    "item": {
+      "item_id": "I015",
+      "item_type": "Cleaning",
+      "item_category": "Home",
+      "item_price": 27.75
+    }
+  },
+  {
+    "order_id": "ORD-AE-000929",
+    "order_date": "2026-11-06",
+    "quantity": 3,
+    "country_code": "AE",
+    "store_id": "S079",
+    "item": {
+      "item_id": "I018",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 25.62
+    }
+  },
+  {
+    "order_id": "ORD-AE-003829",
+    "order_date": "2026-11-06",
+    "quantity": 2,
+    "country_code": "AE",
+    "store_id": "S072",
+    "item": {
+      "item_id": "I001",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 16.71
+    }
+  },
+  {
+    "order_id": "ORD-AE-004484",
+    "order_date": "2026-11-06",
+    "quantity": 6,
+    "country_code": "AE",
+    "store_id": "S075",
+    "item": {
+      "item_id": "I022",
+      "item_type": "Skin Care",
+      "item_category": "Personal Care",
+      "item_price": 14.87
+    }
+  },
+  {
+    "order_id": "ORD-SA-002390",
+    "order_date": "2026-11-06",
+    "quantity": 3,
+    "country_code": "SA",
+    "store_id": "S047",
+    "item": {
+      "item_id": "I016",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 24.07
+    }
+  },
+  {
+    "order_id": "ORD-AE-007114",
+    "order_date": "2026-11-06",
+    "quantity": 2,
+    "country_code": "AE",
+    "store_id": "S022",
+    "item": {
+      "item_id": "I009",
+      "item_type": "Water",
+      "item_category": "Beverages",
+      "item_price": 3.95
+    }
+  },
+  {
+    "order_id": "ORD-SA-005600",
+    "order_date": "2026-11-06",
+    "quantity": 9,
+    "country_code": "SA",
+    "store_id": "S046",
+    "item": {
+      "item_id": "I003",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 8.33
+    }
+  },
+  {
+    "order_id": "ORD-SA-005815",
+    "order_date": "2026-11-06",
+    "quantity": 3,
+    "country_code": "SA",
+    "store_id": "S043",
+    "item": {
+      "item_id": "I018",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 25.62
+    }
+  },
+  {
+    "order_id": "ORD-SA-008483",
+    "order_date": "2026-11-06",
+    "quantity": 3,
+    "country_code": "SA",
+    "store_id": "S039",
+    "item": {
+      "item_id": "I022",
+      "item_type": "Skin Care",
+      "item_category": "Personal Care",
+      "item_price": 14.87
+    }
+  },
+  {
+    "order_id": "ORD-AE-000323",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "AE",
+    "store_id": "S077",
+    "item": {
+      "item_id": "I010",
+      "item_type": "Soft Drink",
+      "item_category": "Beverages",
+      "item_price": 1.21
+    }
+  },
+  {
+    "order_id": "ORD-SA-005424",
+    "order_date": "2026-11-06",
+    "quantity": 4,
+    "country_code": "SA",
+    "store_id": "S092",
+    "item": {
+      "item_id": "I007",
+      "item_type": "Juice",
+      "item_category": "Beverages",
+      "item_price": 7.25
+    }
+  },
+  {
+    "order_id": "ORD-SA-006796",
+    "order_date": "2026-11-06",
+    "quantity": 6,
+    "country_code": "SA",
+    "store_id": "S097",
+    "item": {
+      "item_id": "I005",
+      "item_type": "Beverage Mix",
+      "item_category": "Grocery",
+      "item_price": 18.94
+    }
+  },
+  {
+    "order_id": "ORD-AE-001487",
+    "order_date": "2026-11-06",
+    "quantity": 7,
+    "country_code": "AE",
+    "store_id": "S032",
+    "item": {
+      "item_id": "I016",
+      "item_type": "Textile",
+      "item_category": "Home",
+      "item_price": 24.07
+    }
+  },
+  {
+    "order_id": "ORD-AE-004061",
+    "order_date": "2026-11-06",
+    "quantity": 6,
+    "country_code": "AE",
+    "store_id": "S081",
+    "item": {
+      "item_id": "I021",
+      "item_type": "Oral Care",
+      "item_category": "Personal Care",
+      "item_price": 16.7
+    }
+  },
+  {
+    "order_id": "ORD-SA-004480",
+    "order_date": "2026-11-06",
+    "quantity": 3,
+    "country_code": "SA",
+    "store_id": "S098",
+    "item": {
+      "item_id": "I021",
+      "item_type": "Oral Care",
+      "item_category": "Personal Care",
+      "item_price": 16.7
+    }
+  },
+  {
+    "order_id": "ORD-SA-009668",
+    "order_date": "2026-11-06",
+    "quantity": 10,
+    "country_code": "SA",
+    "store_id": "S036",
+    "item": {
+      "item_id": "I021",
+      "item_type": "Oral Care",
+      "item_category": "Personal Care",
+      "item_price": 16.7
+    }
+  },
+  {
+    "order_id": "ORD-SA-000548",
+    "order_date": "2026-11-06",
+    "quantity": 4,
+    "country_code": "SA",
+    "store_id": "S099",
+    "item": {
+      "item_id": "I008",
+      "item_type": "Soft Drink",
+      "item_category": "Beverages",
+      "item_price": 1.61
+    }
+  },
+  {
+    "order_id": "ORD-SA-005251",
+    "order_date": "2026-11-06",
+    "quantity": 6,
+    "country_code": "SA",
+    "store_id": "S047",
+    "item": {
+      "item_id": "I001",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 16.71
+    }
+  },
+  {
+    "order_id": "ORD-SA-006523",
+    "order_date": "2026-11-06",
+    "quantity": 10,
+    "country_code": "SA",
+    "store_id": "S100",
+    "item": {
+      "item_id": "I019",
+      "item_type": "Hair Care",
+      "item_category": "Personal Care",
+      "item_price": 16.76
+    }
+  },
+  {
+    "order_id": "ORD-SA-007284",
+    "order_date": "2026-11-06",
+    "quantity": 8,
+    "country_code": "SA",
+    "store_id": "S045",
+    "item": {
+      "item_id": "I017",
+      "item_type": "Kitchenware",
+      "item_category": "Home",
+      "item_price": 12.72
+    }
+  },
+  {
+    "order_id": "ORD-SA-001647",
+    "order_date": "2026-11-06",
+    "quantity": 2,
+    "country_code": "SA",
+    "store_id": "S092",
+    "item": {
+      "item_id": "I005",
+      "item_type": "Beverage Mix",
+      "item_category": "Grocery",
+      "item_price": 18.94
+    }
+  },
+  {
+    "order_id": "ORD-AE-008035",
+    "order_date": "2026-11-06",
+    "quantity": 2,
+    "country_code": "AE",
+    "store_id": "S025",
+    "item": {
+      "item_id": "I002",
+      "item_type": "Staple",
+      "item_category": "Grocery",
+      "item_price": 2.58
+    }
+  }
+]
