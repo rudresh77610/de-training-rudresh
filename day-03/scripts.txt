@@ -1,0 +1,92 @@
+1. Start the API (leave this terminal open)
+
+cd ~/Desktop/de-training-rudresh/day-02
+python3 mock_api/app.py
+
+2. Make the input files match the API (new terminal; India goes to the CSV, UAE and Saudi to the JSON)
+
+cd ~/Desktop/de-training-rudresh/day-03
+python3 data_sync/sync_files_with_api.py
+
+3. Run the API pipeline
+
+cd ~/Desktop/de-training-rudresh/day-02
+python3 ingest/ingest.py
+python3 analytics/analytics.py
+
+4. Run the file pipeline
+
+cd ~/Desktop/de-training-rudresh/day-01
+python3 ingest/ingest.py && python3 validate/validate.py && python3 transform/transform.py && python3 analytics/analytics.py
+
+5. Build retailco_database (creates the tables, loads both sides, creates the views)
+
+cd ~/Desktop/de-training-rudresh/day-03
+python3 setup/load_postgres.py
+
+6. Reconciliation
+
+psql -d retailco_database -f day-03/sql/recon_files_vs_api.sql
+psql -d retailco_database -f day-03/sql/recon_mismatches.sql
+psql -d retailco_database -f day-03/sql/recon_order_level.sql
+
+7. The eight questions
+
+psql -d retailco_database -f day-03/sql/q1_dedup_order_lines.sql
+psql -d retailco_database -f day-03/sql/q2_latest_customer_address.sql
+psql -d retailco_database -f day-03/sql/q3_top_products_per_country_month.sql
+psql -d retailco_database -f day-03/sql/q4_first_last_purchase.sql
+psql -d retailco_database -f day-03/sql/q5_mom_revenue_growth_usd.sql
+psql -d retailco_database -f day-03/sql/q6_wtd_mtd_ytd_by_store.sql
+psql -d retailco_database -f day-03/sql/q7_running_total_moving_avg.sql
+psql -d retailco_database -f day-03/sql/q8_customers_never_ordered.sql
+
+8. The two views
+
+psql -d retailco_database -c "SELECT * FROM vw_daily_sales_kpi LIMIT 20;"
+psql -d retailco_database -c "SELECT * FROM vw_top_products LIMIT 20;"
+
+9. The same queries on DuckDB (Q1, Q3, Q5, Q6, Q7 only)
+
+pip3 install duckdb
+python3 setup/run_duckdb.py day-03/sql/q5_mom_revenue_growth_usd.sql
+
+10. Checks
+
+python3 tests/run_checks.py
+
+It should end with All checks passed.
+
+11. EXPLAIN ANALYZE and the index
+
+psql -d retailco_database -f performance/benchmark_setup.sql
+python3 performance/run_benchmark.py
+psql -d retailco_database -f performance/selective_query.sql
+psql -d retailco_database -f performance/add_index.sql
+psql -d retailco_database -f performance/selective_query.sql
+
+The first selective_query.sql is before the index, and the second is after. The benchmark uses its own bench schema, so your real tables are not touched. Results from my test run are in performance/results.md.
+
+
+
+
+SELECT order_id,customer_id,order_date,quantity,item_id,updated_at,status, run_id,COUNT(customer_id) FROM orders GROUPBY order_id,customer_id,order_date,quantity,item_id,updated_at,status, run_id HAVING COUNT(customer_id)>1"
+
+
+
+ order_id      TEXT PRIMARY KEY,
+    customer_id   TEXT,
+    order_date    DATE,
+    quantity      INTEGER,
+    country_code  TEXT,
+    store_id      TEXT,
+    item_id       TEXT,
+    item_price    NUMERIC(10, 2),
+    status        TEXT,
+    updated_at    TIMESTAMP,
+    channel       TEXT,
+    run_id        TEXT,
+    loaded_at
+
+
+    

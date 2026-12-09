@@ -1,0 +1,23 @@
+item_id,item_type,item_category
+I001,Staple,Grocery
+I002,Staple,Grocery
+I003,Staple,Grocery
+I004,Staple,Grocery
+I005,Beverage Mix,Grocery
+I006,Snack,Grocery
+I007,Juice,Beverages
+I008,Soft Drink,Beverages
+I009,Water,Beverages
+I010,Soft Drink,Beverages
+I011,Accessory,Electronics
+I012,Accessory,Electronics
+I013,Accessory,Electronics
+I014,Lighting,Electronics
+I015,Cleaning,Home
+I016,Textile,Home
+I017,Kitchenware,Home
+I018,Textile,Home
+I019,Hair Care,Personal Care
+I020,Body Care,Personal Care
+I021,Oral Care,Personal Care
+I022,Skin Care,Personal Care
