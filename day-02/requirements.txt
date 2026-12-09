@@ -1,0 +1,7 @@
+pytest
+fastapi
+uvicorn
+requests
+pydantic
+psycopg2-binary
+python-dotenv
