@@ -1,0 +1,88 @@
+ // https://dbdiagram.io
+
+
+Table dim_date {
+  date_sk integer [pk]
+  full_date date [unique]
+  year_no integer
+  quarter_no integer
+  month_no integer
+  iso_week integer
+  day_name text
+  is_weekend boolean
+  week_start date [note: 'Monday of the ISO week']
+  month_start date
+  year_start date
+}
+Table dim_store {
+  store_sk bigint [pk]
+  store_id text [note: 'natural key']
+  store_name text [note: 'SCD1']
+  country_code text
+  manager text [note: 'SCD2']
+  region text [note: 'SCD2']
+  effective_from date
+  effective_to date
+  is_current boolean
+  is_inferred boolean
+  indexes { (store_id, effective_from) [unique] }
+}
+Table dim_product {
+  product_sk bigint [pk]
+  item_id text [note: 'natural key']
+  description text [note: 'SCD1']
+  item_type text
+  item_category text
+  list_price numeric [note: 'SCD2']
+  effective_from date
+  effective_to date
+  is_current boolean
+  is_inferred boolean
+  indexes { (item_id, effective_from) [unique] }
+}
+Table dim_customer {
+  customer_sk bigint [pk]
+  customer_id text [unique, note: 'SCD1']
+  customer_name text
+  email text
+  city_name text
+  is_inferred boolean
+}
+Table fact_sales {
+  sales_sk bigint [pk]
+  order_id text
+  item_id text
+  order_date date
+  date_sk integer [ref: > dim_date.date_sk]
+  store_sk bigint [ref: > dim_store.store_sk]
+  product_sk bigint [ref: > dim_product.product_sk]
+  customer_sk bigint [ref: > dim_customer.customer_sk]
+  store_id text
+  channel text
+  country_code text
+  quantity integer
+  unit_price_local numeric
+  currency_code text
+  amount_local numeric
+  usd_per_unit numeric
+  amount_usd numeric
+  indexes { (order_id, item_id) [unique] }
+  Note: 'Every table also has created_at, updated_at, batch_id, source_file'
+}
+Table agg_sales_daily_store {
+  order_date date [pk]
+  store_sk bigint [pk, ref: > dim_store.store_sk]
+  orders integer
+  units integer
+  amount_local numeric
+  amount_usd numeric
+}
+Table agg_inventory_kpi {
+  snapshot_date date [pk]
+  store_sk bigint [pk, ref: > dim_store.store_sk]
+  items_tracked integer
+  total_on_hand integer
+  out_of_stock_items integer
+  avg_daily_units_7d numeric
+  stock_cover_days numeric
+}

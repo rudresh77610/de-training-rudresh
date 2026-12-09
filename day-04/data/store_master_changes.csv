@@ -1,0 +1,111 @@
+store_id,store_name,country_code,manager,region,effective_from,changed_at
+S001,Store S001,IN,Vivaan Nair,North India,2026-01-01,2026-01-01 08:00:00
+S002,Store S002,IN,Diya Al Mansoori,South India,2026-01-01,2026-01-01 08:00:00
+S003,Store S003,IN,Ishaan Gupta,East India,2026-01-01,2026-01-01 08:00:00
+S004,Store S004,IN,Anaya Khan,West India,2026-01-01,2026-01-01 08:00:00
+S005,Store S005,IN,Kabir Al Farsi,North India,2026-01-01,2026-01-01 08:00:00
+S006,Store S006,IN,Meera Rao,South India,2026-01-01,2026-01-01 08:00:00
+S007,Store S007,IN,Rohit Verma,East India,2026-01-01,2026-01-01 08:00:00
+S008,Store S008,IN,Sana Iyer,West India,2026-01-01,2026-01-01 08:00:00
+S009,Store S009,IN,Arjun Al Harbi,North India,2026-01-01,2026-01-01 08:00:00
+S010,Store S010,IN,Zara Sharma,South India,2026-01-01,2026-01-01 08:00:00
+S011,Store S011,IN,Imran Nair,East India,2026-01-01,2026-01-01 08:00:00
+S012,Store S012,IN,Farah Al Mansoori,West India,2026-01-01,2026-01-01 08:00:00
+S013,Store S013,IN,Omar Gupta,North India,2026-01-01,2026-01-01 08:00:00
+S014,Store S014,IN,Layla Khan,South India,2026-01-01,2026-01-01 08:00:00
+S015,Store S015,IN,Yusuf Al Farsi,East India,2026-01-01,2026-01-01 08:00:00
+S016,Store S016,IN,Noor Rao,West India,2026-01-01,2026-01-01 08:00:00
+S017,Store S017,IN,Khalid Verma,North India,2026-01-01,2026-01-01 08:00:00
+S018,Store S018,IN,Huda Iyer,South India,2026-01-01,2026-01-01 08:00:00
+S019,Store S019,IN,Tariq Al Harbi,East India,2026-01-01,2026-01-01 08:00:00
+S020,Store S020,IN,Aarav Sharma,West India,2026-01-01,2026-01-01 08:00:00
+S051,Store S051,IN,Imran Nair,North India,2026-01-01,2026-01-01 08:00:00
+S052,Store S052,IN,Farah Al Mansoori,South India,2026-01-01,2026-01-01 08:00:00
+S053,Store S053,IN,Omar Gupta,East India,2026-01-01,2026-01-01 08:00:00
+S054,Store S054,IN,Layla Khan,West India,2026-01-01,2026-01-01 08:00:00
+S055,Store S055,IN,Yusuf Al Farsi,North India,2026-01-01,2026-01-01 08:00:00
+S056,Store S056,IN,Noor Rao,South India,2026-01-01,2026-01-01 08:00:00
+S057,Store S057,IN,Khalid Verma,East India,2026-01-01,2026-01-01 08:00:00
+S058,Store S058,IN,Huda Iyer,West India,2026-01-01,2026-01-01 08:00:00
+S059,Store S059,IN,Tariq Al Harbi,North India,2026-01-01,2026-01-01 08:00:00
+S060,Store S060,IN,Aarav Sharma,South India,2026-01-01,2026-01-01 08:00:00
+S061,Store S061,IN,Vivaan Nair,East India,2026-01-01,2026-01-01 08:00:00
+S062,Store S062,IN,Diya Al Mansoori,West India,2026-01-01,2026-01-01 08:00:00
+S063,Store S063,IN,Ishaan Gupta,North India,2026-01-01,2026-01-01 08:00:00
+S064,Store S064,IN,Anaya Khan,South India,2026-01-01,2026-01-01 08:00:00
+S065,Store S065,IN,Kabir Al Farsi,East India,2026-01-01,2026-01-01 08:00:00
+S066,Store S066,IN,Meera Rao,West India,2026-01-01,2026-01-01 08:00:00
+S067,Store S067,IN,Rohit Verma,North India,2026-01-01,2026-01-01 08:00:00
+S068,Store S068,IN,Sana Iyer,South India,2026-01-01,2026-01-01 08:00:00
+S069,Store S069,IN,Arjun Al Harbi,East India,2026-01-01,2026-01-01 08:00:00
+S070,Store S070,IN,Zara Sharma,West India,2026-01-01,2026-01-01 08:00:00
+S021,Store S021,AE,Vivaan Nair,Dubai,2026-01-01,2026-01-01 08:00:00
+S022,Store S022,AE,Diya Al Mansoori,Abu Dhabi,2026-01-01,2026-01-01 08:00:00
+S023,Store S023,AE,Ishaan Gupta,Sharjah,2026-01-01,2026-01-01 08:00:00
+S024,Store S024,AE,Anaya Khan,Dubai,2026-01-01,2026-01-01 08:00:00
+S025,Store S025,AE,Kabir Al Farsi,Abu Dhabi,2026-01-01,2026-01-01 08:00:00
+S026,Store S026,AE,Meera Rao,Sharjah,2026-01-01,2026-01-01 08:00:00
+S027,Store S027,AE,Rohit Verma,Dubai,2026-01-01,2026-01-01 08:00:00
+S028,Store S028,AE,Sana Iyer,Abu Dhabi,2026-01-01,2026-01-01 08:00:00
+S029,Store S029,AE,Arjun Al Harbi,Sharjah,2026-01-01,2026-01-01 08:00:00
+S030,Store S030,AE,Zara Sharma,Dubai,2026-01-01,2026-01-01 08:00:00
+S031,Store S031,AE,Imran Nair,Abu Dhabi,2026-01-01,2026-01-01 08:00:00
+S032,Store S032,AE,Farah Al Mansoori,Sharjah,2026-01-01,2026-01-01 08:00:00
+S033,Store S033,AE,Omar Gupta,Dubai,2026-01-01,2026-01-01 08:00:00
+S034,Store S034,AE,Layla Khan,Abu Dhabi,2026-01-01,2026-01-01 08:00:00
+S035,Store S035,AE,Yusuf Al Farsi,Sharjah,2026-01-01,2026-01-01 08:00:00
+S071,Store S071,AE,Imran Nair,Dubai,2026-01-01,2026-01-01 08:00:00
+S072,Store S072,AE,Farah Al Mansoori,Abu Dhabi,2026-01-01,2026-01-01 08:00:00
+S073,Store S073,AE,Omar Gupta,Sharjah,2026-01-01,2026-01-01 08:00:00
+S074,Store S074,AE,Layla Khan,Dubai,2026-01-01,2026-01-01 08:00:00
+S075,Store S075,AE,Yusuf Al Farsi,Abu Dhabi,2026-01-01,2026-01-01 08:00:00
+S076,Store S076,AE,Noor Rao,Sharjah,2026-01-01,2026-01-01 08:00:00
+S077,Store S077,AE,Khalid Verma,Dubai,2026-01-01,2026-01-01 08:00:00
+S078,Store S078,AE,Huda Iyer,Abu Dhabi,2026-01-01,2026-01-01 08:00:00
+S079,Store S079,AE,Tariq Al Harbi,Sharjah,2026-01-01,2026-01-01 08:00:00
+S080,Store S080,AE,Aarav Sharma,Dubai,2026-01-01,2026-01-01 08:00:00
+S081,Store S081,AE,Vivaan Nair,Abu Dhabi,2026-01-01,2026-01-01 08:00:00
+S082,Store S082,AE,Diya Al Mansoori,Sharjah,2026-01-01,2026-01-01 08:00:00
+S083,Store S083,AE,Ishaan Gupta,Dubai,2026-01-01,2026-01-01 08:00:00
+S084,Store S084,AE,Anaya Khan,Abu Dhabi,2026-01-01,2026-01-01 08:00:00
+S085,Store S085,AE,Kabir Al Farsi,Sharjah,2026-01-01,2026-01-01 08:00:00
+S036,Store S036,SA,Noor Rao,Central,2026-01-01,2026-01-01 08:00:00
+S037,Store S037,SA,Khalid Verma,Western,2026-01-01,2026-01-01 08:00:00
+S038,Store S038,SA,Huda Iyer,Eastern,2026-01-01,2026-01-01 08:00:00
+S039,Store S039,SA,Tariq Al Harbi,Central,2026-01-01,2026-01-01 08:00:00
+S040,Store S040,SA,Aarav Sharma,Western,2026-01-01,2026-01-01 08:00:00
+S041,Store S041,SA,Vivaan Nair,Eastern,2026-01-01,2026-01-01 08:00:00
+S042,Store S042,SA,Diya Al Mansoori,Central,2026-01-01,2026-01-01 08:00:00
+S043,Store S043,SA,Ishaan Gupta,Western,2026-01-01,2026-01-01 08:00:00
+S044,Store S044,SA,Anaya Khan,Eastern,2026-01-01,2026-01-01 08:00:00
+S045,Store S045,SA,Kabir Al Farsi,Central,2026-01-01,2026-01-01 08:00:00
+S046,Store S046,SA,Meera Rao,Western,2026-01-01,2026-01-01 08:00:00
+S047,Store S047,SA,Rohit Verma,Eastern,2026-01-01,2026-01-01 08:00:00
+S048,Store S048,SA,Sana Iyer,Central,2026-01-01,2026-01-01 08:00:00
+S049,Store S049,SA,Arjun Al Harbi,Western,2026-01-01,2026-01-01 08:00:00
+S050,Store S050,SA,Zara Sharma,Eastern,2026-01-01,2026-01-01 08:00:00
+S086,Store S086,SA,Meera Rao,Central,2026-01-01,2026-01-01 08:00:00
+S087,Store S087,SA,Rohit Verma,Western,2026-01-01,2026-01-01 08:00:00
+S088,Store S088,SA,Sana Iyer,Eastern,2026-01-01,2026-01-01 08:00:00
+S089,Store S089,SA,Arjun Al Harbi,Central,2026-01-01,2026-01-01 08:00:00
+S090,Store S090,SA,Zara Sharma,Western,2026-01-01,2026-01-01 08:00:00
+S091,Store S091,SA,Imran Nair,Eastern,2026-01-01,2026-01-01 08:00:00
+S092,Store S092,SA,Farah Al Mansoori,Central,2026-01-01,2026-01-01 08:00:00
+S093,Store S093,SA,Omar Gupta,Western,2026-01-01,2026-01-01 08:00:00
+S094,Store S094,SA,Layla Khan,Eastern,2026-01-01,2026-01-01 08:00:00
+S095,Store S095,SA,Yusuf Al Farsi,Central,2026-01-01,2026-01-01 08:00:00
+S096,Store S096,SA,Noor Rao,Western,2026-01-01,2026-01-01 08:00:00
+S097,Store S097,SA,Khalid Verma,Eastern,2026-01-01,2026-01-01 08:00:00
+S098,Store S098,SA,Huda Iyer,Central,2026-01-01,2026-01-01 08:00:00
+S099,Store S099,SA,Tariq Al Harbi,Western,2026-01-01,2026-01-01 08:00:00
+S100,Store S100,SA,Aarav Sharma,Eastern,2026-01-01,2026-01-01 08:00:00
+S010,Store S010,IN,Zara Sharma,West India,2026-11-20,2026-11-19 18:00:00
+S010,Store S010,IN,Rohan Mehta,West India,2026-12-01,2026-11-30 17:00:00
+S012,Store S012,IN,Priya Nambiar,West India,2026-11-25,2026-11-24 12:00:00
+S020,Store S020,IN,Temp Manager,West India,2026-11-22,2026-11-22 09:00:00
+S020,Store S020,IN,Karan Malhotra,West India,2026-11-22,2026-11-22 17:30:00
+S065,Store S065,IN,Kabir Al Farsi,North India,2026-11-15,2026-11-14 10:00:00
+S025,Store S025,AE,Kabir Al Farsi,Sharjah,2026-11-18,2026-11-17 10:00:00
+S090,Store S090,SA,Fahad Al Otaibi,Western,2026-11-28,2026-11-27 10:00:00
+S030,Store S030 Marina,AE,Zara Sharma,Dubai,2026-11-30,2026-11-30 09:00:00
+S040,Store S040,SA,Nasser Al Qahtani,Western,2026-11-12,2026-12-06 09:00:00

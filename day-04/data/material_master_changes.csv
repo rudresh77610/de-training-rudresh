@@ -1,0 +1,30 @@
+item_id,description,item_type,item_category,list_price,effective_from,changed_at
+I001,Staple I001,Staple,Grocery,16.71,2026-01-01,2026-01-01 08:00:00
+I002,Staple I002,Staple,Grocery,2.58,2026-01-01,2026-01-01 08:00:00
+I003,Staple I003,Staple,Grocery,8.33,2026-01-01,2026-01-01 08:00:00
+I004,Staple I004,Staple,Grocery,7.13,2026-01-01,2026-01-01 08:00:00
+I005,Beverage Mix I005,Beverage Mix,Grocery,18.94,2026-01-01,2026-01-01 08:00:00
+I006,Snack I006,Snack,Grocery,17.56,2026-01-01,2026-01-01 08:00:00
+I007,Juice I007,Juice,Beverages,7.25,2026-01-01,2026-01-01 08:00:00
+I008,Soft Drink I008,Soft Drink,Beverages,1.61,2026-01-01,2026-01-01 08:00:00
+I009,Water I009,Water,Beverages,3.95,2026-01-01,2026-01-01 08:00:00
+I010,Soft Drink I010,Soft Drink,Beverages,1.21,2026-01-01,2026-01-01 08:00:00
+I011,Accessory I011,Accessory,Electronics,19.37,2026-01-01,2026-01-01 08:00:00
+I012,Accessory I012,Accessory,Electronics,34.28,2026-01-01,2026-01-01 08:00:00
+I013,Accessory I013,Accessory,Electronics,9.38,2026-01-01,2026-01-01 08:00:00
+I014,Lighting I014,Lighting,Electronics,18.34,2026-01-01,2026-01-01 08:00:00
+I015,Cleaning I015,Cleaning,Home,27.75,2026-01-01,2026-01-01 08:00:00
+I016,Textile I016,Textile,Home,24.07,2026-01-01,2026-01-01 08:00:00
+I017,Kitchenware I017,Kitchenware,Home,12.72,2026-01-01,2026-01-01 08:00:00
+I018,Textile I018,Textile,Home,25.62,2026-01-01,2026-01-01 08:00:00
+I019,Hair Care I019,Hair Care,Personal Care,16.76,2026-01-01,2026-01-01 08:00:00
+I020,Body Care I020,Body Care,Personal Care,3.11,2026-01-01,2026-01-01 08:00:00
+I021,Oral Care I021,Oral Care,Personal Care,16.7,2026-01-01,2026-01-01 08:00:00
+I022,Skin Care I022,Skin Care,Personal Care,14.87,2026-01-01,2026-01-01 08:00:00
+I011,Accessory I011,Accessory,Electronics,21.50,2026-11-20,2026-11-19 09:00:00
+I014,Lighting I014,Lighting,Electronics,19.00,2026-11-25,2026-11-25 08:00:00
+I014,Lighting I014,Lighting,Electronics,20.00,2026-11-25,2026-11-25 16:00:00
+I008,Soft Drink I008,Soft Drink,Beverages,1.75,2026-12-01,2026-11-30 09:00:00
+I012,Accessory I012,Accessory,Electronics,31.00,2026-12-05,2026-12-04 09:00:00
+I005,Beverage Mix (instant),Beverage Mix,Grocery,18.94,2026-11-10,2026-11-10 09:00:00
+I023,Herbal Tea,Beverage Mix,Grocery,6.50,2026-12-01,2026-11-30 09:00:00
