@@ -9,6 +9,8 @@ My data engineering training project: RetailCo, one folder per day. Each folder 
 | `day-03/` | Day 3 | SQL analytics, file vs API reconciliation, views and a performance test. |
 | `day-04/` | Day 4 | Star-schema data warehouse in PostgreSQL: SCD2 store and product history, late-arriving data, aggregates, tests and demo. |
 | `day-05/` | Day 5 | Bronze, Silver and Gold lakehouse pipeline with PySpark and Delta Lake on MinIO. Needs Python 3.12 and its own venv. |
+| `day-06/` | Day 6 | Spark tuning: faster Gold job, tiny files, data skew, and a Delta vs Iceberg vs Hudi comparison. Has `PERFORMANCE.md` (Spark UI screenshots are added after the runs). Uses the Day 5 venv. |
+| `day-07/` | Day 7 | dbt project on DuckDB (`day-07/retailco_dbt`): staging, intermediate and marts, incremental model, snapshot (SCD2), tests, contract, macro and docs. Has its own venv (Python 3.12). |
 
 ## Order to run
 
@@ -19,6 +21,8 @@ The days build on each other and look for each other as sibling folders, so keep
 3. `day-03/`: `python3 setup/load_postgres.py` builds the database `retailco_database` from Day 1 and Day 2.
 4. `day-04/`: `python3 load/run_load.py` builds the warehouse `retailco_data_warehouse` from the Day 1 Parquet files and `retailco_database`.
 5. `day-05/`: start MinIO, then run `python3 generate_retail_data.py`, and then Bronze, Silver and Gold (see `day-05/README.md`).
+6. `day-06/`: needs the Day 5 Silver and Gold tables. Follow the quick start in `day-06/README.md`.
+7. `day-07/retailco_dbt/`: needs the files in `day-05/output`. Follow `day-07/retailco_dbt/README.md` (`dbt run-operation load_raw`, then `dbt build`).
 
 ## Notes
 

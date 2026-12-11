@@ -1,0 +1,245 @@
+version: 2
+models:
+  - name: stg_india_orders
+    description: India sales, one row per order line. Names and types are fixed; country and channel are mapped
+      with the seeds.
+    columns:
+      - name: order_id
+        description: Order number. One order can have several lines.
+        data_tests:
+          - not_null
+      - name: line_no
+        description: Line number inside the order (1, 2, 3, ...).
+        data_tests:
+          - not_null
+      - name: order_date
+        description: Date of the order.
+        data_tests:
+          - not_null
+      - name: channel
+        description: 'Sales channel: online, in_store or mobile_app.'
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - online
+                - in_store
+                - mobile_app
+      - name: channel_group
+        description: digital (online and mobile_app) or physical (in_store). From the seed channel_map.
+      - name: status
+        description: 'Order status: completed, shipped, cancelled or returned.'
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - completed
+                - shipped
+                - cancelled
+                - returned
+      - name: item_id
+        description: Product id.
+        data_tests:
+          - not_null
+      - name: quantity
+        description: Units sold on the line.
+      - name: item_price
+        description: Price of one unit, in local currency.
+      - name: line_total_local
+        description: Quantity x item price, in local currency.
+        data_tests:
+          - non_negative
+      - name: store_id
+        description: Id of the store.
+        data_tests:
+          - not_null
+      - name: country_code
+        description: 'Standard two-letter country code: IN, AE or SA. Spellings are mapped with the seed country_map.'
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - IN
+      - name: customer_id
+        description: Id of the customer.
+        data_tests:
+          - not_null
+      - name: source_system
+        description: 'india or gulf: the file set the row came from.'
+  - name: stg_gulf_orders
+    description: UAE and Saudi sales, one row per order line. The nested items of each order become one row each.
+    columns:
+      - name: order_id
+        description: Order number. One order can have several lines.
+        data_tests:
+          - not_null
+      - name: line_no
+        description: Line number inside the order (1, 2, 3, ...).
+        data_tests:
+          - not_null
+      - name: order_date
+        description: Date of the order.
+        data_tests:
+          - not_null
+      - name: channel
+        description: 'Sales channel: online, in_store or mobile_app.'
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - online
+                - in_store
+                - mobile_app
+      - name: channel_group
+        description: digital (online and mobile_app) or physical (in_store). From the seed channel_map.
+      - name: status
+        description: 'Order status: completed, shipped, cancelled or returned.'
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - completed
+                - shipped
+                - cancelled
+                - returned
+      - name: item_id
+        description: Product id.
+        data_tests:
+          - not_null
+      - name: quantity
+        description: Units sold on the line.
+      - name: item_price
+        description: Price of one unit, in local currency.
+      - name: line_total_local
+        description: Quantity x item price, in local currency.
+        data_tests:
+          - non_negative
+      - name: store_id
+        description: Id of the store.
+        data_tests:
+          - not_null
+      - name: country_code
+        description: 'Standard two-letter country code: IN, AE or SA. Spellings are mapped with the seed country_map.'
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - AE
+                - SA
+      - name: customer_id
+        description: Id of the customer.
+        data_tests:
+          - not_null
+      - name: source_system
+        description: 'india or gulf: the file set the row came from.'
+  - name: stg_stores
+    description: All stores (India and Gulf) in one shape.
+    columns:
+      - name: store_id
+        description: Id of the store.
+        data_tests:
+          - unique
+          - not_null
+      - name: store_name
+        description: Name of the store.
+      - name: country_code
+        description: 'Standard two-letter country code: IN, AE or SA. Spellings are mapped with the seed country_map.'
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - IN
+                - AE
+                - SA
+      - name: city_name
+        description: City.
+      - name: manager
+        description: Store manager. A change makes a new row in dim_store_history.
+      - name: region
+        description: Sales region of the store (for example APAC or MEA). A change makes a new row in dim_store_history.
+      - name: effective_from
+        description: Date from which this row is valid at the source.
+      - name: source_system
+        description: 'india or gulf: the file set the row came from.'
+  - name: stg_products
+    description: All products (India and Gulf) in one shape. A product can appear in both files.
+    columns:
+      - name: item_id
+        description: Product id.
+        data_tests:
+          - not_null
+      - name: description
+        description: Product description.
+      - name: item_type
+        description: Product type (for example Electronics, Grocery, Apparel, Home).
+      - name: item_category
+        description: Product category inside the type.
+      - name: list_price
+        description: List price of the product.
+        data_tests:
+          - non_negative
+      - name: effective_from
+        description: Date from which this row is valid at the source.
+      - name: source_system
+        description: 'india or gulf: the file set the row came from.'
+  - name: stg_customers
+    description: All customers. Gulf customers come from their own file, India customers from the India order file.
+    columns:
+      - name: customer_id
+        description: Id of the customer.
+        data_tests:
+          - not_null
+      - name: customer_name
+        description: Name of the customer.
+      - name: email
+        description: Email address of the customer.
+      - name: phone
+        description: Phone number of the customer.
+      - name: country_code
+        description: 'Standard two-letter country code: IN, AE or SA. Spellings are mapped with the seed country_map.'
+      - name: city_name
+        description: City.
+      - name: signup_date
+        description: Date the customer signed up.
+      - name: source_system
+        description: 'india or gulf: the file set the row came from.'
+  - name: stg_exchange_rates
+    description: Daily USD rate per currency unit for INR, AED and SAR.
+    columns:
+      - name: rate_date
+        description: Date of the exchange rate.
+        data_tests:
+          - not_null
+      - name: currency_code
+        description: 'Currency code: INR, AED or SAR.'
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - INR
+                - AED
+                - SAR
+      - name: usd_per_unit
+        description: USD value of one unit of the local currency on the order date.
+        data_tests:
+          - not_null
+          - non_negative
+  - name: stg_countries
+    description: Country, currency and time zone for IN, AE and SA.
+    columns:
+      - name: country_code
+        description: 'Standard two-letter country code: IN, AE or SA. Spellings are mapped with the seed country_map.'
+        data_tests:
+          - unique
+          - not_null
+          - accepted_values:
+              values:
+                - IN
+                - AE
+                - SA
+      - name: currency_code
+        description: 'Currency code: INR, AED or SAR.'
+        data_tests:
+          - not_null
+      - name: timezone
+        description: Time zone of the country.

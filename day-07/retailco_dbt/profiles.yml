@@ -1,0 +1,8 @@
+# dbt looks for this file in the folder you run dbt from, so run dbt inside retailco_dbt.
+retailco_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: retailco.duckdb   # the database is this one file
+      threads: 4

@@ -1,0 +1,31 @@
+version: 2
+seeds:
+  - name: country_map
+    description: Maps every spelling of a country (code, short name or long name, in upper case) to the standard
+      two-letter country_code and the country name.
+    config:
+      column_types:
+        country_alias: varchar
+        country_code: varchar
+        country_name: varchar
+    columns:
+      - name: country_alias
+        description: A spelling of the country as it appears in the files, in upper case.
+      - name: country_code
+        description: Standard two-letter country code.
+      - name: country_name
+        description: Country name.
+  - name: channel_map
+    description: Maps each sales channel to a display name and a group (digital or physical).
+    config:
+      column_types:
+        channel: varchar
+        channel_name: varchar
+        channel_group: varchar
+    columns:
+      - name: channel
+        description: 'Channel as it appears in the files: online, in_store or mobile_app.'
+      - name: channel_name
+        description: Display name of the channel.
+      - name: channel_group
+        description: digital or physical.

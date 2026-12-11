@@ -1,0 +1,32 @@
+name: retailco_dbt
+version: "1.0.0"
+config-version: 2
+profile: retailco_dbt
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+snapshot-paths: ["snapshots"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+analysis-paths: ["analyses"]
+clean-targets: ["target", "dbt_packages"]
+
+# One schema per layer. In DuckDB they show up as main_staging, main_intermediate, main_marts.
+models:
+  retailco_dbt:
+    staging:
+      +schema: staging
+      +materialized: view        # cheap, always shows the latest raw data
+    intermediate:
+      +schema: intermediate
+      +materialized: view        # steps between layers; no need to store them
+    marts:
+      +schema: marts
+      +materialized: table       # what people query: stored, so queries are fast
+
+# Folder with the generated raw files (relative to the project folder)
+vars:
+  raw_data_dir: "../../day-05/output"
+
+# Incremental models: how many days before the newest loaded date are loaded again
+  lookback_days: 3

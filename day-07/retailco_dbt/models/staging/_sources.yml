@@ -1,0 +1,59 @@
+version: 2
+
+sources:
+  - name: raw
+    description: >
+      Raw RetailCo files loaded as is by the load_raw macro.
+      India comes from CSV files, UAE and Saudi Arabia from JSON files.
+    schema: raw
+
+    tables:
+      # --- tables that receive new rows: freshness is checked ---
+      # The files have no load time, so freshness uses the business date of the newest row.
+      - name: india_orders
+        description: India sales, one row per order line (one flat CSV file, all columns text).
+        loaded_at_field: "cast(order_date as timestamp)"
+        freshness:
+          warn_after: {count: 30, period: day}
+          error_after: {count: 90, period: day}
+
+      - name: gulf_orders
+        description: UAE and Saudi orders, one row per order, with the order lines nested in items.
+        loaded_at_field: "cast(order_date as timestamp)"
+        freshness:
+          warn_after: {count: 30, period: day}
+          error_after: {count: 90, period: day}
+
+      - name: india_exchange_rates
+        description: Daily USD rate per currency unit for India (INR).
+        loaded_at_field: "cast(rate_date as timestamp)"
+        freshness:
+          warn_after: {count: 30, period: day}
+          error_after: {count: 90, period: day}
+
+      - name: gulf_exchange_rates
+        description: Daily USD rate per currency unit for UAE (AED) and Saudi Arabia (SAR).
+        loaded_at_field: "cast(rate_date as timestamp)"
+        freshness:
+          warn_after: {count: 30, period: day}
+          error_after: {count: 90, period: day}
+
+      # --- master data: it changes rarely, so there is no freshness check ---
+      - name: india_stores
+        description: India stores.
+        freshness: null
+      - name: india_products
+        description: Product master for India.
+        freshness: null
+      - name: gulf_stores
+        description: UAE and Saudi stores.
+        freshness: null
+      - name: gulf_products
+        description: Product master for UAE and Saudi Arabia.
+        freshness: null
+      - name: gulf_customers
+        description: UAE and Saudi customers.
+        freshness: null
+      - name: gulf_countries
+        description: Country, currency and time zone for UAE and Saudi Arabia.
+        freshness: null

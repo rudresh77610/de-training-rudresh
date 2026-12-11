@@ -1,0 +1,110 @@
+version: 2
+models:
+  - name: int_order_lines_unioned
+    description: 'India and Gulf order lines in one table. Ephemeral: dbt puts it inside int_order_lines_usd, so
+      no table is created.'
+    columns:
+      - name: order_id
+        description: Order number. One order can have several lines.
+      - name: line_no
+        description: Line number inside the order (1, 2, 3, ...).
+      - name: order_date
+        description: Date of the order.
+      - name: channel
+        description: 'Sales channel: online, in_store or mobile_app.'
+      - name: channel_group
+        description: digital (online and mobile_app) or physical (in_store). From the seed channel_map.
+      - name: status
+        description: 'Order status: completed, shipped, cancelled or returned.'
+      - name: item_id
+        description: Product id.
+      - name: quantity
+        description: Units sold on the line.
+      - name: item_price
+        description: Price of one unit, in local currency.
+      - name: line_total_local
+        description: Quantity x item price, in local currency.
+      - name: store_id
+        description: Id of the store.
+      - name: country_code
+        description: 'Standard two-letter country code: IN, AE or SA. Spellings are mapped with the seed country_map.'
+      - name: customer_id
+        description: Id of the customer.
+      - name: source_system
+        description: 'india or gulf: the file set the row came from.'
+  - name: int_order_lines_usd
+    description: Order lines with the currency, the exchange rate of the order date and the line total in USD (macro
+      to_usd).
+    columns:
+      - name: order_id
+        description: Order number. One order can have several lines.
+      - name: line_no
+        description: Line number inside the order (1, 2, 3, ...).
+      - name: order_date
+        description: Date of the order.
+      - name: channel
+        description: 'Sales channel: online, in_store or mobile_app.'
+      - name: channel_group
+        description: digital (online and mobile_app) or physical (in_store). From the seed channel_map.
+      - name: status
+        description: 'Order status: completed, shipped, cancelled or returned.'
+      - name: item_id
+        description: Product id.
+      - name: quantity
+        description: Units sold on the line.
+      - name: item_price
+        description: Price of one unit, in local currency.
+      - name: line_total_local
+        description: Quantity x item price, in local currency.
+      - name: store_id
+        description: Id of the store.
+      - name: country_code
+        description: 'Standard two-letter country code: IN, AE or SA. Spellings are mapped with the seed country_map.'
+      - name: customer_id
+        description: Id of the customer.
+      - name: source_system
+        description: 'india or gulf: the file set the row came from.'
+      - name: currency_code
+        description: 'Currency code: INR, AED or SAR.'
+      - name: usd_per_unit
+        description: USD value of one unit of the local currency on the order date.
+        data_tests:
+          - not_null
+      - name: line_total_usd
+        description: 'Line total in USD: line_total_local x usd_per_unit, rounded (macro to_usd).'
+        data_tests:
+          - not_null
+
+unit_tests:
+  - name: test_usd_conversion
+    description: >
+      Local amount x the rate of the order date = USD amount, rounded to 2 decimals.
+      Each country uses its own currency. A date without a rate gives no USD amount.
+    model: int_order_lines_usd
+    given:
+      # int_order_lines_unioned is ephemeral, so its fixture is written as SQL
+      - input: ref('int_order_lines_unioned')
+        format: sql
+        rows: |
+          select 'O1' as order_id, 1 as line_no, date '2026-11-01' as order_date, 'IN' as country_code, cast(1000.00 as double) as line_total_local
+          union all
+          select 'O2', 1, date '2026-11-01', 'AE', cast(100.00 as double)
+          union all
+          select 'O3', 1, date '2026-11-02', 'IN', cast(999.99 as double)
+          union all
+          select 'O4', 1, date '2026-12-31', 'IN', cast(500.00 as double)
+      - input: ref('stg_countries')
+        rows:
+          - {country_code: IN, currency_code: INR}
+          - {country_code: AE, currency_code: AED}
+      - input: ref('stg_exchange_rates')
+        rows:
+          - {rate_date: '2026-11-01', currency_code: INR, usd_per_unit: 0.012}
+          - {rate_date: '2026-11-02', currency_code: INR, usd_per_unit: 0.0125}
+          - {rate_date: '2026-11-01', currency_code: AED, usd_per_unit: 0.27}
+    expect:
+      rows:
+        - {order_id: O1, currency_code: INR, usd_per_unit: 0.012,  line_total_usd: 12.00}
+        - {order_id: O2, currency_code: AED, usd_per_unit: 0.27,   line_total_usd: 27.00}
+        - {order_id: O3, currency_code: INR, usd_per_unit: 0.0125, line_total_usd: 12.50}
+        - {order_id: O4, currency_code: INR, usd_per_unit: null,   line_total_usd: null}

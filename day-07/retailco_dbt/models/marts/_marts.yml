@@ -1,0 +1,248 @@
+version: 2
+models:
+  - name: dim_store
+    description: One row per store, current state. For the history use dim_store_history.
+    columns:
+      - name: store_id
+        description: Id of the store.
+        data_tests:
+          - unique
+          - not_null
+      - name: store_name
+        description: Name of the store.
+      - name: country_code
+        description: 'Standard two-letter country code: IN, AE or SA. Spellings are mapped with the seed country_map.'
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - IN
+                - AE
+                - SA
+      - name: country_name
+        description: Country name, from the seed country_map.
+      - name: city_name
+        description: City.
+      - name: manager
+        description: Store manager. A change makes a new row in dim_store_history.
+      - name: region
+        description: Sales region of the store (for example APAC or MEA). A change makes a new row in dim_store_history.
+        data_tests:
+          - not_null
+      - name: effective_from
+        description: Date from which this row is valid at the source.
+  - name: dim_product
+    description: One row per product. If a product is in both product files, the newest row wins.
+    columns:
+      - name: item_id
+        description: Product id.
+        data_tests:
+          - unique
+          - not_null
+      - name: description
+        description: Product description.
+      - name: item_type
+        description: Product type (for example Electronics, Grocery, Apparel, Home).
+      - name: item_category
+        description: Product category inside the type.
+      - name: list_price
+        description: List price of the product.
+        data_tests:
+          - non_negative
+      - name: effective_from
+        description: Date from which this row is valid at the source.
+  - name: dim_customer
+    description: One row per customer.
+    columns:
+      - name: customer_id
+        description: Id of the customer.
+        data_tests:
+          - unique
+          - not_null
+      - name: customer_name
+        description: Name of the customer.
+      - name: email
+        description: Email address of the customer.
+      - name: phone
+        description: Phone number of the customer.
+      - name: country_code
+        description: 'Standard two-letter country code: IN, AE or SA. Spellings are mapped with the seed country_map.'
+        data_tests:
+          - accepted_values:
+              values:
+                - IN
+                - AE
+                - SA
+      - name: city_name
+        description: City.
+      - name: signup_date
+        description: Date the customer signed up.
+  - name: dim_store_history
+    description: 'Store history (SCD Type 2): one row per store version, built from the snapshot store_snapshot.'
+    columns:
+      - name: store_version_id
+        description: Id of one version of a store (one row of the history).
+        data_tests:
+          - unique
+          - not_null
+      - name: store_id
+        description: Id of the store.
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_store')
+              field: store_id
+      - name: store_name
+        description: Name of the store.
+      - name: country_code
+        description: 'Standard two-letter country code: IN, AE or SA. Spellings are mapped with the seed country_map.'
+      - name: city_name
+        description: City.
+      - name: manager
+        description: Store manager. A change makes a new row in dim_store_history.
+      - name: region
+        description: Sales region of the store (for example APAC or MEA). A change makes a new row in dim_store_history.
+      - name: valid_from
+        description: Start of this store version.
+        data_tests:
+          - not_null
+      - name: valid_to
+        description: End of this store version. 9999-12-31 for the current version.
+      - name: is_current
+        description: True for the newest version of the store.
+  - name: fct_sales
+    description: 'Fact table: one row per order line, in local currency and USD. Incremental (unique key sale_id,
+      3-day lookback for late rows) with an enforced contract on the column types.'
+    config:
+      contract:
+        enforced: true
+    columns:
+      - name: sale_id
+        description: 'Key of the order line: order_id and line_no joined with a dash.'
+        data_type: varchar
+        data_tests:
+          - unique
+          - not_null
+      - name: order_id
+        description: Order number. One order can have several lines.
+        data_type: varchar
+        data_tests:
+          - not_null
+      - name: line_no
+        description: Line number inside the order (1, 2, 3, ...).
+        data_type: integer
+      - name: order_date
+        description: Date of the order.
+        data_type: date
+      - name: store_id
+        description: Id of the store.
+        data_type: varchar
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_store')
+              field: store_id
+      - name: item_id
+        description: Product id.
+        data_type: varchar
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_product')
+              field: item_id
+      - name: customer_id
+        description: Id of the customer.
+        data_type: varchar
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_customer')
+              field: customer_id
+      - name: country_code
+        description: 'Standard two-letter country code: IN, AE or SA. Spellings are mapped with the seed country_map.'
+        data_type: varchar
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - IN
+                - AE
+                - SA
+      - name: channel
+        description: 'Sales channel: online, in_store or mobile_app.'
+        data_type: varchar
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - online
+                - in_store
+                - mobile_app
+      - name: channel_group
+        description: digital (online and mobile_app) or physical (in_store). From the seed channel_map.
+        data_type: varchar
+      - name: status
+        description: 'Order status: completed, shipped, cancelled or returned.'
+        data_type: varchar
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - completed
+                - shipped
+                - cancelled
+                - returned
+      - name: quantity
+        description: Units sold on the line.
+        data_type: integer
+      - name: item_price
+        description: Price of one unit, in local currency.
+        data_type: double
+        data_tests:
+          - non_negative
+      - name: line_total_local
+        description: Quantity x item price, in local currency.
+        data_type: double
+        data_tests:
+          - non_negative
+      - name: currency_code
+        description: 'Currency code: INR, AED or SAR.'
+        data_type: varchar
+      - name: usd_per_unit
+        description: USD value of one unit of the local currency on the order date.
+        data_type: double
+      - name: line_total_usd
+        description: 'Line total in USD: line_total_local x usd_per_unit, rounded (macro to_usd).'
+        data_type: double
+        data_tests:
+          - not_null
+          - non_negative
+      - name: item_price_usd
+        description: Price of one unit in USD (macro to_usd).
+        data_type: double
+        data_tests:
+          - non_negative
+      - name: source_system
+        description: 'india or gulf: the file set the row came from.'
+        data_type: varchar
+  - name: fct_daily_sales
+    description: Sales per day, country and channel, summed from fct_sales.
+    columns:
+      - name: order_date
+        description: Date of the order.
+        data_tests:
+          - not_null
+      - name: country_code
+        description: 'Standard two-letter country code: IN, AE or SA. Spellings are mapped with the seed country_map.'
+      - name: channel
+        description: 'Sales channel: online, in_store or mobile_app.'
+      - name: orders
+        description: Number of different orders.
+      - name: order_lines
+        description: Number of order lines.
+      - name: units
+        description: Total units sold.
+      - name: sales_usd
+        description: Total sales in USD.
+        data_tests:
+          - non_negative

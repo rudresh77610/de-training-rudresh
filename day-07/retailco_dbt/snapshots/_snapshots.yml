@@ -1,0 +1,26 @@
+version: 2
+snapshots:
+  - name: store_snapshot
+    description: History of every store (SCD Type 2). A store row with a newer effective_from closes the old version
+      and starts a new one.
+    columns:
+      - name: store_id
+        description: Id of the store.
+      - name: store_name
+        description: Name of the store.
+      - name: country_code
+        description: 'Standard two-letter country code: IN, AE or SA. Spellings are mapped with the seed country_map.'
+      - name: city_name
+        description: City.
+      - name: manager
+        description: Store manager. A change makes a new row in dim_store_history.
+      - name: region
+        description: Sales region of the store (for example APAC or MEA). A change makes a new row in dim_store_history.
+      - name: effective_from
+        description: Date from which this row is valid at the source.
+      - name: dbt_scd_id
+        description: Id of one version of a store, made by dbt.
+      - name: dbt_valid_from
+        description: Start of this version.
+      - name: dbt_valid_to
+        description: End of this version. Empty for the current version.

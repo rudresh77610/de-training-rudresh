@@ -1,0 +1,17 @@
+version: 2
+
+macros:
+  - name: to_usd
+    description: >
+      Converts an amount from local currency to USD: amount x rate, rounded.
+      The result is null when the rate is null.
+    arguments:
+      - name: amount_column
+        type: string
+        description: Column (or expression) with the amount in local currency.
+      - name: rate_column
+        type: string
+        description: Column with the USD value of one unit of the local currency.
+      - name: decimals
+        type: integer
+        description: Number of decimals to round to. Default 2.
