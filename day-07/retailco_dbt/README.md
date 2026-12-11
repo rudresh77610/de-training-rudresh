@@ -24,12 +24,36 @@ tests/            singular tests; tests/generic holds custom generic tests
 
 Other rules: model names are lower case with underscores; one model per file, and the file name is the model name; keys are named `<thing>_id`; staging never reads from marts.
 
-## How to run
+## How to run (fresh clone)
+You need Python 3.12 and the Day 5 data. Do the steps in order.
+
+**1. Make the Day 5 data** (about 3 GB; skip if `day-05/output` already has the files). The Day 5 venv needs Python 3.12 too.
 ```
-cd day-07/retailco_dbt
+cd day-05
+python3.12 -m venv venv && source venv/bin/activate && pip install -r requirements.txt
+python3 generate_retail_data.py
+```
+
+**2. Set up and build the dbt project**
+```
+cd ../day-07/retailco_dbt
+bash setup.sh
+```
+`setup.sh` makes the venv, installs `requirements.txt` (dbt-core 1.9 and dbt-duckdb 1.9), converts the JSON files to JSON Lines (`prepare_jsonl.py`), then runs `dbt debug`, `dbt run-operation load_raw`, `dbt seed` and `dbt build`. Expect `PASS=102` at the end.
+
+**Or step by step**
+```
+python3.12 -m venv venv
 source venv/bin/activate
+pip install -r requirements.txt
+python3 prepare_jsonl.py          # order.json etc. -> order.jsonl etc. (once)
 dbt debug
+dbt run-operation load_raw        # raw files -> DuckDB schema raw
+dbt seed
+dbt build                         # models, snapshot and tests
+dbt docs generate && dbt docs serve --port 8081
 ```
+Run `dbt` from this folder, because `profiles.yml` is here. Use dbt-core 1.9: dbt-core 2.x needs a download from GitHub that some networks block.
 
 ## 2. Sources, freshness and seeds
 

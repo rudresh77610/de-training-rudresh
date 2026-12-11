@@ -22,7 +22,7 @@ The days build on each other and look for each other as sibling folders, so keep
 4. `day-04/`: `python3 load/run_load.py` builds the warehouse `retailco_data_warehouse` from the Day 1 Parquet files and `retailco_database`.
 5. `day-05/`: start MinIO, then run `python3 generate_retail_data.py`, and then Bronze, Silver and Gold (see `day-05/README.md`).
 6. `day-06/`: needs the Day 5 Silver and Gold tables. Follow the quick start in `day-06/README.md`.
-7. `day-07/retailco_dbt/`: needs the files in `day-05/output`. Follow `day-07/retailco_dbt/README.md` (`dbt run-operation load_raw`, then `dbt build`).
+7. `day-07/retailco_dbt/`: needs the files in `day-05/output`. Run `bash setup.sh` there (it makes its own venv, installs dbt and builds everything). See `day-07/retailco_dbt/README.md`.
 
 ## Notes
 

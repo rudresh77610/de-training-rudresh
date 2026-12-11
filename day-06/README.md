@@ -11,6 +11,12 @@ The Day 5 Gold job is slow, the lake has many tiny files, and 5 stores produce 6
 | Iceberg hands-on (snapshots, partition evolution) | `iceberg_silver.py` |
 | This README | `README.md` |
 
+## Before you start (fresh clone)
+1. Day 5 must be set up and built: Python 3.12 venv in `day-05` (`pip install -r requirements.txt`), MinIO running with the bucket created, `generate_retail_data.py`, then Bronze, Silver and Gold (see `day-05/README.md`).
+2. Java 17 or 11 must be installed (PySpark needs it): `java -version`.
+3. Day 6 uses the Day 5 venv. `iceberg_silver.py` also needs internet once, to download the Iceberg jar.
+4. Change the venv path below if your folders are somewhere else.
+
 ## Quick start
 Use the day-05 venv, with MinIO running and Silver built. Run from this folder.
 ```
