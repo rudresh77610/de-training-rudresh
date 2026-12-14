@@ -1,0 +1,4 @@
+# ruff: look only for real errors (syntax errors, undefined names, broken comparisons).
+# Style rules are not on, so the older days do not turn the build red for taste.
+[lint]
+select = ["E9", "F63", "F7", "F82"]
