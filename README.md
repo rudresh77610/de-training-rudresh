@@ -11,6 +11,7 @@ My data engineering training project: RetailCo, one folder per day. Each folder 
 | `day-05/` | Day 5 | Bronze, Silver and Gold lakehouse pipeline with PySpark and Delta Lake on MinIO. Needs Python 3.12 and its own venv. |
 | `day-06/` | Day 6 | Spark tuning: faster Gold job, tiny files, data skew, and a Delta vs Iceberg vs Hudi comparison. Has `PERFORMANCE.md` (Spark UI screenshots are added after the runs). Uses the Day 5 venv. |
 | `day-07/` | Day 7 | dbt project on DuckDB (`day-07/retailco_dbt`): staging, intermediate and marts, incremental model, snapshot (SCD2), tests, contract, macro and docs. Has its own venv (Python 3.12). |
+| `day-08/` | Day 8 | Scheduling and monitoring: Airflow (planned). |
 
 ## Order to run
 
