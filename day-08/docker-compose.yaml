@@ -1,0 +1,126 @@
+# Airflow 3 for RetailCo. Start:   bash setup_env.sh && docker compose --profile images build && docker compose up -d
+# Open:  http://localhost:8080   (local use only: no login, the port is open to this computer only)
+#
+# All secrets are variables from the file .env (made by setup_env.sh). Nothing secret is written here.
+
+name: retailco
+
+x-airflow-common: &airflow-common
+  image: retailco-airflow:latest
+  build:
+    context: ./airflow
+  user: "${AIRFLOW_UID:-50000}:0"
+  group_add:
+    - "${DOCKER_GID:-0}"                   # lets the user talk to the Docker socket (Linux: your docker group id)
+  extra_hosts:
+    - "host.docker.internal:host-gateway"  # the mock API and PostgreSQL run on your computer
+  environment: &airflow-env
+    AIRFLOW__CORE__EXECUTOR: LocalExecutor
+    AIRFLOW__CORE__LOAD_EXAMPLES: "False"
+    AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/repo/day-08/dags
+    AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:${AIRFLOW_DB_PASSWORD:?run setup_env.sh}@airflow-db/airflow
+    AIRFLOW__WORKERS__EXECUTION_API_SERVER_URL: http://airflow-apiserver:8080/execution/
+    AIRFLOW__API_AUTH__JWT_SECRET: ${AIRFLOW_SECRET:?run setup_env.sh}
+    AIRFLOW__API__SECRET_KEY: ${AIRFLOW_SECRET}
+    AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_ALL_ADMINS: "True"   # no login screen. Local use only.
+    PYTHONPATH: /opt/airflow/repo/day-08          # so the DAG can import "tasks.alerts"
+    # --- used by the DAG and the task scripts ---
+    HOST_REPO_DIR: ${HOST_REPO_DIR:?run setup_env.sh}
+    RETRY_DELAY_SECONDS: ${RETRY_DELAY_SECONDS:-600}
+    AIRFLOW_BASE_URL: http://localhost:8080
+    SLACK_WEBHOOK_URL: ${SLACK_WEBHOOK_URL:-}
+    # --- Day 2 API pipeline ---
+    CLIENT_ID: ${CLIENT_ID:-demo-client}
+    CLIENT_SECRET: ${CLIENT_SECRET:-demo-secret}
+    API_BASE_URL: ${API_BASE_URL:-http://host.docker.internal:8000}
+    DB_HOST: ${DB_HOST:-host.docker.internal}
+    DB_PORT: ${DB_PORT:-5432}
+    DB_NAME: ${DB_NAME:-retailco}
+    DB_USER: ${DB_USER:-}
+    DB_PASSWORD: ${DB_PASSWORD:-}
+  volumes:
+    - ..:/opt/airflow/repo                        # the whole repository
+    - airflow-logs:/opt/airflow/logs
+    - /var/run/docker.sock:/var/run/docker.sock   # so a task can start a container
+  depends_on:
+    airflow-init:
+      condition: service_completed_successfully
+
+services:
+  airflow-db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: airflow
+      POSTGRES_PASSWORD: ${AIRFLOW_DB_PASSWORD:?run setup_env.sh}
+      POSTGRES_DB: airflow
+    volumes:
+      - airflow-db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "airflow"]
+      interval: 5s
+      retries: 10
+    restart: unless-stopped
+
+  airflow-init:
+    <<: *airflow-common
+    depends_on:
+      airflow-db:
+        condition: service_healthy
+    entrypoint: /bin/bash
+    command:
+      - -c
+      - |
+        set -e
+        airflow db migrate
+        # folders that the task containers write to. They must exist on your computer before a container mounts them.
+        cd /opt/airflow/repo
+        mkdir -p day-01/output day-01/analytics/output day-01/validate/rejected day-01/transform/rejected \
+                 day-01/ingest/bad_rows day-05/output day-05/lakehouse day-07/retailco_dbt/target \
+                 day-08/reports day-08/raw
+        echo "init done"
+
+  airflow-apiserver:
+    <<: *airflow-common
+    command: api-server
+    ports:
+      - "127.0.0.1:8080:8080"
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://localhost:8080/api/v2/monitor/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+    restart: unless-stopped
+
+  airflow-scheduler:
+    <<: *airflow-common
+    command: scheduler
+    restart: unless-stopped
+
+  airflow-dag-processor:
+    <<: *airflow-common
+    command: dag-processor
+    restart: unless-stopped
+
+  # ---- The images that the task containers use. They are not started, only built:
+  #        docker compose --profile images build
+  etl-image:
+    profiles: ["images"]
+    image: retailco-etl:latest
+    build:
+      context: ../day-01
+  spark-image:
+    profiles: ["images"]
+    image: retailco-spark:latest
+    build:
+      context: ..
+      dockerfile: day-08/images/spark/Dockerfile
+  dbt-image:
+    profiles: ["images"]
+    image: retailco-dbt:latest
+    build:
+      context: ..
+      dockerfile: day-08/images/dbt/Dockerfile
+
+volumes:
+  airflow-db-data:
+  airflow-logs:

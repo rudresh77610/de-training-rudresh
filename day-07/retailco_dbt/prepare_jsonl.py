@@ -20,6 +20,10 @@ for name in names:
     if not os.path.exists(source):
         print("missing:", source, "(run generate_retail_data.py first)")
         sys.exit(1)
+    # already converted and not older than the .json file? then skip (a re-run costs nothing)
+    if os.path.exists(target) and os.path.getmtime(target) >= os.path.getmtime(source):
+        print(name + ".jsonl: up to date, skipped")
+        continue
     count = 0
     with open(source) as src, open(target, "w") as out:
         for line in src:

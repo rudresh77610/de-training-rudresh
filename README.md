@@ -11,7 +11,7 @@ My data engineering training project: RetailCo, one folder per day. Each folder 
 | `day-05/` | Day 5 | Bronze, Silver and Gold lakehouse pipeline with PySpark and Delta Lake on MinIO. Needs Python 3.12 and its own venv. |
 | `day-06/` | Day 6 | Spark tuning: faster Gold job, tiny files, data skew, and a Delta vs Iceberg vs Hudi comparison. Has `PERFORMANCE.md` (Spark UI screenshots are added after the runs). Uses the Day 5 venv. |
 | `day-07/` | Day 7 | dbt project on DuckDB (`day-07/retailco_dbt`): staging, intermediate and marts, incremental model, snapshot (SCD2), tests, contract, macro and docs. Has its own venv (Python 3.12). |
-| `day-08/` | Day 8 | Scheduling and monitoring: Airflow (planned). |
+| `day-08/` | Day 8 | Airflow 3 DAG `retailco_daily` in Docker: runs Day 1, 2, 5 and 7 daily, with a freshness gate, retries, alerts, backfill, a runbook and CI on GitHub Actions. |
 
 ## Order to run
 
@@ -24,6 +24,7 @@ The days build on each other and look for each other as sibling folders, so keep
 5. `day-05/`: start MinIO, then run `python3 generate_retail_data.py`, and then Bronze, Silver and Gold (see `day-05/README.md`).
 6. `day-06/`: needs the Day 5 Silver and Gold tables. Follow the quick start in `day-06/README.md`.
 7. `day-07/retailco_dbt/`: needs the files in `day-05/output`. Run `bash setup.sh` there (it makes its own venv, installs dbt and builds everything). See `day-07/retailco_dbt/README.md`.
+8. `day-08/`: runs everything above on a schedule. Follow `day-08/README.md` (setup, demos and the runbook).
 
 ## Notes
 

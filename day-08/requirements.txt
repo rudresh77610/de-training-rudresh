@@ -1,0 +1,10 @@
+# Packages for the tests in this folder (the Airflow image has its own list, see airflow/Dockerfile).
+# Install with the Airflow constraints file, see the CI workflow.
+apache-airflow==3.3.2
+apache-airflow-providers-docker
+apache-airflow-providers-standard
+pytest
+requests
+python-dotenv
+pydantic
+psycopg2-binary

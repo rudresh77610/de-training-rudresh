@@ -1,4 +1,5 @@
-# Runs on every pull request: ruff (lint), pytest (tests) and dbt build (on DuckDB).
+# Runs on every pull request: ruff (lint), pytest (tests), the Day 8 Airflow tests, dbt build (on DuckDB)
+# and a check of the Docker files.
 name: CI
 
 on:
@@ -35,6 +36,44 @@ jobs:
           cache-dependency-path: ${{ matrix.folder }}/requirements.txt
       - run: pip install -r requirements.txt
       - run: python -m pytest tests -v
+
+  airflow:
+    name: Day 8 DAG tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: day-08/requirements.txt
+      # the Airflow "constraints" file pins every package to a version that works with Airflow 3.3.2
+      - name: Install Airflow and the test packages
+        run: >
+          pip install -r day-08/requirements.txt
+          --constraint https://raw.githubusercontent.com/apache/airflow/constraints-3.3.2/constraints-3.12.txt
+      - name: Test the DAG and the task scripts
+        working-directory: day-08
+        run: python -m pytest tests -v
+
+  docker:
+    name: Docker files
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check docker-compose.yaml
+        working-directory: day-08
+        run: |
+          bash setup_env.sh
+          docker compose config --quiet
+      - name: Build the Day 1 ETL and the dbt images
+        working-directory: day-08
+        run: docker compose --profile images build etl-image dbt-image
+      - name: Run the Day 1 ETL container on a sample day
+        run: |
+          mkdir -p /tmp/out
+          docker run --rm -v "$PWD/day-01/data:/app/data:ro" -v /tmp/out:/app/output retailco-etl:latest --date 2026-12-08
+          test -n "$(find /tmp/out -name sales.parquet)"
 
   dbt:
     name: dbt build (DuckDB)
