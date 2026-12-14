@@ -1,0 +1,14 @@
+data/
+output/
+**/__pycache__/
+**/*.pyc
+.pytest_cache/
+ingest/ingested_data/
+ingest/bad_rows/
+ingest/logs/
+validate/validated_data/
+validate/rejected/
+transform/output/
+transform/rejected/
+analytics/output/
+tests/

@@ -1,0 +1,5 @@
+.env
+raw/
+inbox/*
+!inbox/.gitkeep
+logs/
