@@ -75,9 +75,18 @@ with DAG(
         image="retailco-etl:latest",
         command="--date {{ ds }}",                 # the image runs: python -m pipeline --date <day>
         docker_url="unix://var/run/docker.sock",
+        # Every folder that must SURVIVE the container is mounted. A folder that is not mounted
+        # is thrown away when the container ends, and the next day would start from nothing.
+        #   output          clean sales, one folder per country and date (replaced for the same date)
+        #   analytics/output  the star schema (dim_store, dim_item, dim_order, fact_sales), it grows day by day
+        #   the three reject folders   rejected rows, kept for the audit
         mounts=[
             Mount(source=HOST_ETL_DIR + "/data", target="/app/data", type="bind", read_only=True),
             Mount(source=HOST_ETL_DIR + "/output", target="/app/output", type="bind"),
+            Mount(source=HOST_ETL_DIR + "/analytics/output", target="/app/analytics/output", type="bind"),
+            Mount(source=HOST_ETL_DIR + "/validate/rejected", target="/app/validate/rejected", type="bind"),
+            Mount(source=HOST_ETL_DIR + "/transform/rejected", target="/app/transform/rejected", type="bind"),
+            Mount(source=HOST_ETL_DIR + "/ingest/bad_rows", target="/app/ingest/bad_rows", type="bind"),
         ],
         mount_tmp_dir=False,
         auto_remove="success",
