@@ -25,3 +25,13 @@ test_run/
 # Secrets and API data
 .env
 raw/
+
+# Run files made by Docker, Spark and dbt
+**/lakehouse/
+**/spark-warehouse/
+**/metastore_db/
+**/derby.log
+**/*.duckdb
+**/*.duckdb.wal
+**/target/
+**/dbt_packages/

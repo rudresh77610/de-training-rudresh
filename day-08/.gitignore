@@ -1,5 +1,4 @@
 .env
 raw/
-inbox/*
-!inbox/.gitkeep
+reports/
 logs/

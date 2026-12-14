@@ -20,7 +20,7 @@ from pydantic import ValidationError
 
 # Day 2's folder. In Docker it is /opt/airflow/retailco_api.
 HERE = os.path.dirname(os.path.abspath(__file__))
-API_PROJECT = os.getenv("API_PROJECT", os.path.join(HERE, "..", "..", "retailco_api"))
+API_PROJECT = os.getenv("API_PROJECT", os.path.join(HERE, "..", "..", "day-02"))
 RAW_DIR = os.getenv("RAW_DIR", os.path.join(HERE, "..", "raw"))
 sys.path.insert(0, os.path.join(API_PROJECT, "ingest"))
 
